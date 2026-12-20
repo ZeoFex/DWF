@@ -6,6 +6,7 @@ import { siteConfig } from "@/content";
 import { getOrganizationSchema } from "@/lib/seo-schemas";
 import { getSiteUrl } from "@/lib/site-url";
 import "./globals.css";
+import { BrowserErrorReporter } from "@/components/monitoring/browser-error-reporter";
 
 const manrope = Manrope({
   subsets: ["latin"],
@@ -67,6 +68,7 @@ export default function RootLayout({
       <body className="flex min-h-screen flex-col">
         <JsonLd data={getOrganizationSchema()} />
         <SiteChrome>{children}</SiteChrome>
+        <BrowserErrorReporter />
       </body>
     </html>
   );
