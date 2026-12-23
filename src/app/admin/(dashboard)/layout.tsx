@@ -1,6 +1,7 @@
 import { redirect } from "next/navigation";
 import { AdminSidebar, AdminTopbar } from "@/components/admin";
 import { getAdminSession } from "@/lib/auth";
+import { ReportProblemButton } from "@/components/monitoring/report-problem-button";
 
 export const dynamic = "force-dynamic";
 
@@ -21,6 +22,7 @@ export default async function AdminDashboardLayout({
         <AdminTopbar session={session} />
         <main className="flex-1 overflow-auto p-4 lg:p-6">{children}</main>
       </div>
+      <ReportProblemButton />
     </div>
   );
 }
