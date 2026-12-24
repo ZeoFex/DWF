@@ -5,14 +5,14 @@ import type { BlogCategory, BlogPost } from "@/types";
 export const blogPosts: BlogPost[] = [
   {
     slug: "1000-girl-project-milestone-642",
-    title: "642 Girls and Counting: 1000 Girl Project Mid-Campaign Update",
+    title: "1000 Girl Project Update: 315 Pupils So Far",
     excerpt:
-      "Our flagship campaign has reached 642 girls across 12 partner schools. What we have learned so far, and what comes next.",
+      "The 1000 Girl Project has reached 315 pupils at 3 partner schools. What we have learned so far, and what comes next.",
     content: [
-      "When we launched the 1000 Girl Project in January 2025, we set a goal to reach 1,000 girls with health kits, mentorship and school support by the end of 2026. Today 642 girls are enrolled (sample figure). Thank you to our team, volunteers and donors.",
+      "When we launched the 1000 Girl Project in January 2025, we set a goal to reach 1,000 girls with health kits, mentorship and school support by the end of 2026. So far 315 pupils at 3 partner schools have joined (sample figures). Thank you to our team, volunteers and donors.",
       "Each enrolled girl receives a dignity kit, quarterly mentorship sessions, and access to wellness and career workshops. We've also trained 96 peer ambassadors who keep the conversations going in their schools after our visits end.",
       "Our mid-campaign review showed a 23% improvement (sample figure) in school attendance among enrolled girls compared to the term before enrollment. These figures are placeholders until a formal evaluation is done. Feedback from teachers and parents has been positive.",
-      "Next, we're expanding to three additional schools in the Eastern Region and recruiting 22 new volunteer mentors for the spring cohort. If you'd like to support the next 358 girls, visit our donation page or contact us about corporate partnerships.",
+      "Next, we plan to add more schools and recruit more volunteer mentors. If you'd like to help us reach 1,000 girls, visit our donation page or contact us about corporate partnerships.",
       "(This article uses sample data. Verified figures will be published after an independent audit.)",
     ],
     category: "programs",

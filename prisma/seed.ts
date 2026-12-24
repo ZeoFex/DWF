@@ -188,32 +188,32 @@ async function main() {
         "Main campaign to reach 1,000 girls with health kits, mentorship, and school support.",
       status: ProjectStatus.ACTIVE,
       featured: true,
-      goal: 150000,
-      raised: 87450,
+      goal: 60000,
+      raised: 41000,
       currency: "GHS",
-      girlsSupported: 642,
+      girlsSupported: 315,
       timelineStart: new Date("2025-01-15"),
       timelineEnd: new Date("2026-12-31"),
       milestones: [
         { date: "2025-03-01", label: "Campaign launch" },
         { date: "2026-12-31", label: "Goal: 1,000 girls supported" },
       ],
-      location: "Greater Accra & Eastern Region, Ghana",
+      location: "Greater Accra & Ashanti Region, Ghana",
       activities: [
         "Dignity kit distribution",
         "Mentorship sessions",
         "School wellness workshops",
       ],
       impact: [
-        "642 girls enrolled (sample)",
-        "12 partner schools engaged (sample)",
+        "315 pupils enrolled (sample)",
+        "3 partner schools engaged (sample)",
       ],
       sponsors: [],
       updates: [
         {
           date: "2025-11-20",
-          title: "642 Girls and Counting",
-          summary: "Mid-campaign milestone update.",
+          title: "315 Pupils So Far",
+          summary: "315 pupils at 3 partner schools have joined the project.",
         },
       ],
       galleryUrls: [
@@ -230,11 +230,11 @@ async function main() {
     update: {},
     create: {
       slug: "1000-girl-project-milestone-642",
-      title: "642 Girls and Counting: 1000 Girl Project Mid-Campaign Update",
+      title: "1000 Girl Project Update: 315 Pupils So Far",
       excerpt:
-        "Our flagship campaign has reached 642 girls across 12 partner schools.",
+        "The 1000 Girl Project has reached 315 pupils at 3 partner schools.",
       content:
-        "When we launched the 1000 Girl Project, we set a goal to reach 1,000 girls with health kits, mentorship, and school support.\n\nToday 642 girls are enrolled (sample figure). Thank you to our team, volunteers and donors.\n\n(Sample content.)",
+        "When we launched the 1000 Girl Project, we set a goal to reach 1,000 girls with health kits, mentorship, and school support.\n\nSo far 315 pupils at 3 partner schools have joined (sample figures). Thank you to our team, volunteers and donors.\n\n(Sample content.)",
       category: "programs",
       author: "Akosua Frimpong",
       imageUrl:

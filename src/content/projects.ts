@@ -18,11 +18,8 @@ export const projects: Project[] = [
       start: "2025-01-15",
       end: "2026-12-31",
       milestones: [
-        { date: "2025-03-01", label: "Campaign launch and first 100 girls enrolled" },
-        { date: "2025-06-15", label: "Mid-year review: 350 girls reached" },
-        { date: "2025-09-01", label: "Expanded to Eastern Region partner schools" },
-        { date: "2026-01-01", label: "Target: 750 girls with full program support" },
-        { date: "2026-12-31", label: "Goal: 1,000 girls supported across all three programs" },
+        { date: "2025-03-01", label: "Campaign launch" },
+        { date: "2026-12-31", label: "Goal: 1,000 girls supported" },
       ],
     },
     location: "Greater Accra & Ashanti Region, Ghana",
@@ -50,21 +47,9 @@ export const projects: Project[] = [
     updates: [
       {
         date: "2025-11-20",
-        title: "642 Girls and Counting",
+        title: "315 Pupils So Far",
         summary:
-          "We've reached 642 girls across 12 partner schools. Thank you to every donor and volunteer who made this milestone possible. Our next push targets 750 by January.",
-      },
-      {
-        date: "2025-08-10",
-        title: "Eastern Region Expansion",
-        summary:
-          "Three new schools in Koforidua joined the project, bringing menstrual health workshops to 180 additional girls in rural communities.",
-      },
-      {
-        date: "2025-04-05",
-        title: "First 200 Girls Enrolled",
-        summary:
-          "Celebrating our first cohort with a community event in East Legon. Girls received kits, met their mentors, and shared their hopes for the year ahead.",
+          "315 pupils at 3 partner schools have joined the project. Thank you to every donor and volunteer.",
       },
     ],
     galleryImageUrls: [
