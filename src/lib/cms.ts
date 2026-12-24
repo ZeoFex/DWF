@@ -32,6 +32,19 @@ export async function getBlogPostBySlug(slug: string) {
   }
 }
 
+/** Slugs of posts saved in the admin as draft or archived. */
+export async function getUnpublishedBlogSlugs(): Promise<string[]> {
+  try {
+    const posts = await prisma.blogPost.findMany({
+      where: { status: { not: published } },
+      select: { slug: true },
+    });
+    return posts.map((post) => post.slug);
+  } catch {
+    return [];
+  }
+}
+
 export async function getPublishedPrograms() {
   try {
     return await prisma.program.findMany({

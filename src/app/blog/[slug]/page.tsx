@@ -11,10 +11,9 @@ import { Container } from "@/components/ui/Container";
 import { PageHero } from "@/components/ui/PageHero";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import {
-  blogPosts,
-  getBlogPostBySlug,
-  getRelatedPosts,
-} from "@/content";
+  getPublicBlogPostBySlug,
+  getPublicRelatedPosts,
+} from "@/lib/public-blog";
 import { getArticleSchema } from "@/lib/seo-schemas";
 import { getSiteUrl } from "@/lib/site-url";
 import type { BlogCategory } from "@/types";
@@ -49,15 +48,13 @@ function renderParagraph(text: string) {
   });
 }
 
-export function generateStaticParams() {
-  return blogPosts.map((post) => ({ slug: post.slug }));
-}
+export const dynamic = "force-dynamic";
 
 export async function generateMetadata({
   params,
 }: BlogPostPageProps): Promise<Metadata> {
   const { slug } = await params;
-  const post = getBlogPostBySlug(slug);
+  const post = await getPublicBlogPostBySlug(slug);
 
   if (!post) {
     return { title: "Article Not Found" };
@@ -93,7 +90,7 @@ export async function generateMetadata({
 
 export default async function BlogPostPage({ params }: BlogPostPageProps) {
   const { slug } = await params;
-  const post = getBlogPostBySlug(slug);
+  const post = await getPublicBlogPostBySlug(slug);
 
   if (!post) {
     notFound();
@@ -101,7 +98,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
 
   const siteUrl = getSiteUrl();
   const url = `${siteUrl}/blog/${post.slug}`;
-  const relatedPosts = getRelatedPosts(post.slug, 3);
+  const relatedPosts = await getPublicRelatedPosts(post, 3);
 
   return (
     <>

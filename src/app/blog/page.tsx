@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
 import { BlogExplorer } from "@/components/blog/BlogExplorer";
 import { PageHero } from "@/components/ui/PageHero";
-import { blogPosts as staticPosts, images } from "@/content";
-import { getPublishedBlogPosts } from "@/lib/cms";
+import { images } from "@/content";
+import { getPublicBlogPosts } from "@/lib/public-blog";
 import { getSiteUrl } from "@/lib/site-url";
-import type { BlogCategory, BlogPost } from "@/types";
 
 const siteUrl = getSiteUrl();
 
@@ -24,26 +23,10 @@ export const metadata: Metadata = {
   },
 };
 
-function mapDbPosts(
-  posts: Awaited<ReturnType<typeof getPublishedBlogPosts>>
-): BlogPost[] {
-  return posts.map((post) => ({
-    slug: post.slug,
-    title: post.title,
-    excerpt: post.excerpt,
-    content: post.content.split("\n\n").filter(Boolean),
-    category: post.category as BlogCategory,
-    publishedAt: (post.publishedAt ?? post.createdAt).toISOString().slice(0, 10),
-    author: post.author,
-    imageUrl: post.imageUrl ?? images.blog.default,
-    featured: post.featured,
-    isIllustrative: true as const,
-  }));
-}
+export const dynamic = "force-dynamic";
 
 export default async function BlogPage() {
-  const dbPosts = await getPublishedBlogPosts();
-  const posts = dbPosts.length > 0 ? mapDbPosts(dbPosts) : staticPosts;
+  const posts = await getPublicBlogPosts();
 
   return (
     <>

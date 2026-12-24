@@ -16,13 +16,13 @@ import {
   TestimonialsSection,
 } from "@/components";
 import {
-  getLatestPosts,
   images,
   impactData,
   IMPACT_DATA_DISCLAIMER,
   programs,
   siteConfig,
 } from "@/content";
+import { getPublicLatestPosts } from "@/lib/public-blog";
 import { getPublicFeaturedProject } from "@/lib/public-projects";
 
 export const metadata: Metadata = {
@@ -35,7 +35,7 @@ export const dynamic = "force-dynamic";
 
 export default async function HomePage() {
   const featuredProject = await getPublicFeaturedProject();
-  const latestPosts = getLatestPosts(3);
+  const latestPosts = await getPublicLatestPosts(3);
   const featuredStory = impactData.successStories[0];
 
   return (
