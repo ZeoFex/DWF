@@ -11,42 +11,42 @@ export const impactData: ImpactData = {
       label: "Girls reached since founding",
       value: 4200,
       suffix: "+",
-      note: "Illustrative cumulative reach across all programs",
+      note: "Sample figure: total reach across all programs",
       isIllustrative: true,
     },
     {
       label: "Partner schools",
       value: 32,
       suffix: "",
-      note: "Illustrative count of active and past school partnerships",
+      note: "Sample figure: active and past school partnerships",
       isIllustrative: true,
     },
     {
       label: "Dignity kits distributed",
       value: 6800,
       suffix: "+",
-      note: "Illustrative total kits including pads, soap, and educational materials",
+      note: "Sample figure: kits including pads, soap, and educational materials",
       isIllustrative: true,
     },
     {
       label: "Volunteer hours contributed",
       value: 12400,
       suffix: "+",
-      note: "Illustrative volunteer time logged through 2025",
+      note: "Sample figure: volunteer time logged through 2025",
       isIllustrative: true,
     },
     {
       label: "Mentorship pairs formed",
       value: 210,
       suffix: "+",
-      note: "Illustrative active and graduated mentor-mentee matches",
+      note: "Sample figure: active and graduated mentor-mentee matches",
       isIllustrative: true,
     },
     {
       label: "Communities served",
       value: 18,
       suffix: "",
-      note: "Illustrative communities across Greater Accra and Eastern Region",
+      note: "Sample figure: communities across Greater Accra and Eastern Region",
       isIllustrative: true,
     },
   ],
@@ -121,16 +121,16 @@ export const impactData: ImpactData = {
       id: "ss-1",
       title: "From Absentee to Class Representative",
       summary:
-        "After receiving dignity kits and joining a peer ambassador club, one student went from missing a week each month to becoming her class representative — a illustrative example of how consistent support restores confidence.",
+        "After receiving dignity kits and joining a peer ambassador club, one student went from missing a week each month to becoming her class representative. (Sample story.)",
       programSlug: "menstrual-health",
       imageUrl: images.programs.menstrualHealth.gallery[0],
       isIllustrative: true,
     },
     {
       id: "ss-2",
-      title: "A Scholarship Dream Realized",
+      title: "A Scholarship to Study Public Health",
       summary:
-        "Through mentorship and application support, a program graduate secured a partial scholarship to study public health — an illustrative story of how career guidance opens doors.",
+        "Through mentorship and application support, a program graduate secured a partial scholarship to study public health. (Sample story.)",
       programSlug: "career-development",
       imageUrl: images.programs.careerDevelopment.gallery[1],
       isIllustrative: true,
@@ -139,7 +139,7 @@ export const impactData: ImpactData = {
       id: "ss-3",
       title: "Finding Her Voice in Wellness Circle",
       summary:
-        "A shy teenager who struggled with anxiety learned coping strategies in our wellness circle and now co-facilitates sessions for younger girls — illustrative of peer-led sustainability.",
+        "A shy teenager who struggled with anxiety learned coping strategies in our wellness circle and now co-facilitates sessions for younger girls. (Sample story.)",
       programSlug: "mental-health",
       imageUrl: images.programs.mentalHealth.gallery[0],
       isIllustrative: true,
@@ -148,7 +148,7 @@ export const impactData: ImpactData = {
       id: "ss-4",
       title: "Community Leaders Become Allies",
       summary:
-        "A parent workshop in a rural community shifted attitudes among fathers who now actively support their daughters' education — an illustrative community transformation story.",
+        "A parent workshop in a rural community changed the minds of fathers, who now support their daughters' education. (Sample story.)",
       programSlug: "menstrual-health",
       imageUrl: images.gallery.communityOutreach,
       isIllustrative: true,
@@ -160,9 +160,9 @@ export const impactData: ImpactData = {
       id: "ba-1",
       title: "School Attendance",
       before:
-        "Girls in partner schools missed an illustrative average of 5–7 days per term due to menstruation-related barriers.",
+        "Girls in partner schools missed an average of 5 to 7 days per term because of their periods (sample figure).",
       after:
-        "After program enrollment, absenteeism dropped to an illustrative 1–2 days per term, with peer support sustaining improvement.",
+        "After joining the program, they missed 1 to 2 days per term (sample figure).",
       programSlug: "menstrual-health",
       isIllustrative: true,
     },
@@ -170,9 +170,9 @@ export const impactData: ImpactData = {
       id: "ba-2",
       title: "Confidence to Seek Help",
       before:
-        "An illustrative 78% of surveyed girls reported they would not tell an adult about emotional struggles.",
+        "78% of surveyed girls said they would not tell an adult about emotional struggles (sample figure).",
       after:
-        "After wellness programming, an illustrative 62% said they now know at least one trusted person to talk to.",
+        "After the wellness sessions, 62% said they know at least one trusted person to talk to (sample figure).",
       programSlug: "mental-health",
       isIllustrative: true,
     },
@@ -180,9 +180,9 @@ export const impactData: ImpactData = {
       id: "ba-3",
       title: "Career Vision",
       before:
-        "An illustrative 65% of mentees could not name a professional woman in their desired field before the program.",
+        "65% of mentees could not name a professional woman in the field they wanted to work in (sample figure).",
       after:
-        "After six months of mentorship, an illustrative 89% had identified role models and set concrete education or career goals.",
+        "After six months of mentorship, 89% had role models and clear education or career goals (sample figure).",
       programSlug: "career-development",
       isIllustrative: true,
     },
@@ -193,7 +193,7 @@ export const impactData: ImpactData = {
       year: 2024,
       title: "2024 Annual Impact Report",
       summary:
-        "Illustrative summary covering program expansion, Eastern Region outreach completion, and volunteer growth.",
+        "Sample summary covering program expansion, Eastern Region outreach completion, and volunteer growth.",
       downloadUrl: "#",
       isIllustrative: true,
     },
@@ -201,7 +201,7 @@ export const impactData: ImpactData = {
       year: 2023,
       title: "2023 Annual Impact Report",
       summary:
-        "Illustrative summary of founding-year milestones, first school partnerships, and initial dignity kit distributions.",
+        "Sample summary of founding-year milestones, first school partnerships, and initial dignity kit distributions.",
       downloadUrl: "#",
       isIllustrative: true,
     },
@@ -209,7 +209,7 @@ export const impactData: ImpactData = {
       year: 2022,
       title: "2022 Founding Report",
       summary:
-        "Illustrative document outlining the foundation's launch, mission, and first community engagements.",
+        "Sample document outlining the foundation's launch, mission, and first community engagements.",
       downloadUrl: "#",
       isIllustrative: true,
     },
@@ -248,7 +248,7 @@ export const impactData: ImpactData = {
       category: "Fundraising & Growth",
       percentage: 5,
       description:
-        "Donor stewardship, campaign materials, and capacity building for sustainable growth.",
+        "Donor relations, campaign materials and staff training.",
       isIllustrative: true,
     },
   ],
@@ -256,4 +256,4 @@ export const impactData: ImpactData = {
 
 /** Disclaimer text for impact statistics display. */
 export const IMPACT_DATA_DISCLAIMER =
-  "All impact figures on this page are illustrative placeholders for website development. Verified statistics will be published following independent audit.";
+  "All impact figures on this page are sample figures. Verified statistics will be published after an independent audit.";

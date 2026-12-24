@@ -7,13 +7,13 @@ export const galleryAlbums: GalleryAlbum[] = [
     slug: "community-outreach",
     title: "Community Outreach",
     description:
-      "Moments from our community health fairs, parent dialogues, and neighborhood engagement events across Greater Accra.",
+      "Photos from our community health fairs, parent dialogues and neighborhood events across Greater Accra.",
     coverImageUrl: images.gallery.communityOutreach,
     images: [
       {
         url: images.gallery.communityOutreach,
         alt: "Volunteers and community members gathered at an outdoor health fair",
-        caption: "Community health fair in East Legon — illustrative photo",
+        caption: "Community health fair in East Legon (sample photo)",
       },
       {
         url: "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80",
@@ -86,7 +86,7 @@ export const galleryAlbums: GalleryAlbum[] = [
       {
         url: "https://images.unsplash.com/photo-1531487487862-6abf10f6d48a?w=800&q=80",
         alt: "Young women working together on a technology project",
-        caption: "STEM workshop — introduction to coding concepts",
+        caption: "STEM workshop: introduction to coding",
       },
       {
         url: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=800&q=80",
@@ -104,13 +104,13 @@ export const galleryAlbums: GalleryAlbum[] = [
     slug: "events",
     title: "Events",
     description:
-      "Fundraisers, graduations, mentor matching days, and celebration events that bring our community together.",
+      "Fundraisers, graduations, mentor matching days, and celebrations.",
     coverImageUrl: images.gallery.events,
     images: [
       {
         url: images.gallery.events,
         alt: "Audience seated at a foundation fundraising event",
-        caption: "Annual fundraiser gala — illustrative event photo",
+        caption: "Annual fundraiser gala (sample photo)",
       },
       {
         url: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&q=80",
@@ -120,7 +120,7 @@ export const galleryAlbums: GalleryAlbum[] = [
       {
         url: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=800&q=80",
         alt: "Mentors and mentees meeting at a matching event",
-        caption: "Mentor matching day — first meetings and goal setting",
+        caption: "Mentor matching day: first meetings and goal setting",
       },
       {
         url: "https://images.unsplash.com/photo-1529390079861-591de354faf5?w=800&q=80",
@@ -133,7 +133,7 @@ export const galleryAlbums: GalleryAlbum[] = [
     slug: "volunteer-activities",
     title: "Volunteer Activities",
     description:
-      "Our dedicated volunteers sorting kits, facilitating sessions, mentoring girls, and powering every program.",
+      "Our volunteers sorting kits, running sessions and mentoring girls.",
     coverImageUrl: images.gallery.volunteerActivities,
     images: [
       {
@@ -154,7 +154,7 @@ export const galleryAlbums: GalleryAlbum[] = [
       {
         url: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=800&q=80",
         alt: "Professional woman mentoring a young student",
-        caption: "One-on-one mentorship meeting — illustrative photo",
+        caption: "One-on-one mentorship meeting (sample photo)",
       },
       {
         url: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=800&q=80",

@@ -138,9 +138,8 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
 
             {post.isIllustrative && (
               <p className="mt-6 rounded-xl bg-[#F0A070]/15 px-4 py-3 text-sm text-[#1E1E1E]/80">
-                This article contains illustrative placeholder content for
-                website development. Verified facts and figures will be published
-                before public launch.
+                This is a sample article. Its facts and figures have not been
+                verified.
               </p>
             )}
 

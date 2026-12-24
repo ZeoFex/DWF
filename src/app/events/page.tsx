@@ -14,11 +14,11 @@ const past = getPastEvents();
 export const metadata: Metadata = {
   title: "Events",
   description:
-    "Discover upcoming workshops, fundraisers, outreach days, and community events hosted by Dr. Wynette's Foundation across Greater Accra, Ghana.",
+    "See upcoming workshops, fundraisers, outreach days, and community events hosted by Dr. Wynette's Foundation across Greater Accra, Ghana.",
   openGraph: {
     title: "Events | Dr. Wynette's Foundation",
     description:
-      "Join us at foundation events — register for workshops, galas, volunteer orientations, and community outreach days.",
+      "Register for foundation workshops, galas, volunteer orientations, and community outreach days.",
     url: `${siteUrl}/events`,
     images: [{ url: images.gallery.events, width: 1200, height: 630 }],
   },
@@ -37,7 +37,7 @@ export default function EventsPage() {
       <JsonLd data={eventSchemas} />
       <PageHero
         title="Events"
-        description="Connect with our community at workshops, fundraisers, volunteer orientations, and outreach days. Event listings are illustrative until officially confirmed."
+        description="Workshops, fundraisers, volunteer orientations and outreach days. The events listed here are samples until we confirm them."
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "Events" }]}
         backgroundImage={images.gallery.events}
       />

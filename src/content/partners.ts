@@ -12,7 +12,7 @@ export const partners: Partner[] = [
     logoUrl: images.placeholders.partnerLogo("Health Supplies"),
     website: "#",
     description:
-      "Illustrative placeholder partner — a health supplies company supporting dignity kit procurement. Not an actual affiliation.",
+      "Sample partner: a health supplies company supporting dignity kit procurement. Not an actual affiliation.",
     isPlaceholder: true,
   },
   {
@@ -21,7 +21,7 @@ export const partners: Partner[] = [
     logoUrl: images.placeholders.partnerLogo("Accra Foundation"),
     website: "#",
     description:
-      "Illustrative placeholder partner — a community foundation providing grant support. Not an actual affiliation.",
+      "Sample partner: a community foundation providing grant support. Not an actual affiliation.",
     isPlaceholder: true,
   },
   {
@@ -30,7 +30,7 @@ export const partners: Partner[] = [
     logoUrl: images.placeholders.partnerLogo("Edu Trust"),
     website: "#",
     description:
-      "Illustrative placeholder partner — an education trust supporting school partnerships. Not an actual affiliation.",
+      "Sample partner: an education trust supporting school partnerships. Not an actual affiliation.",
     isPlaceholder: true,
   },
   {
@@ -39,7 +39,7 @@ export const partners: Partner[] = [
     logoUrl: images.placeholders.partnerLogo("Tech Hub"),
     website: "#",
     description:
-      "Illustrative placeholder partner — a technology hub providing STEM workshop space. Not an actual affiliation.",
+      "Sample partner: a technology hub providing STEM workshop space. Not an actual affiliation.",
     isPlaceholder: true,
   },
   {
@@ -48,7 +48,7 @@ export const partners: Partner[] = [
     logoUrl: images.placeholders.partnerLogo("Women Leaders"),
     website: "#",
     description:
-      "Illustrative placeholder partner — a professional network supplying career mentors. Not an actual affiliation.",
+      "Sample partner: a professional network supplying career mentors. Not an actual affiliation.",
     isPlaceholder: true,
   },
   {
@@ -57,7 +57,7 @@ export const partners: Partner[] = [
     logoUrl: images.placeholders.partnerLogo("Retail Group"),
     website: "#",
     description:
-      "Illustrative placeholder partner — a retail group hosting pad drive collection points. Not an actual affiliation.",
+      "Sample partner: a retail group hosting pad drive collection points. Not an actual affiliation.",
     isPlaceholder: true,
   },
   {
@@ -66,7 +66,7 @@ export const partners: Partner[] = [
     logoUrl: images.placeholders.partnerLogo("Media House"),
     website: "#",
     description:
-      "Illustrative placeholder partner — a media organization amplifying foundation stories. Not an actual affiliation.",
+      "Sample partner: a media organization sharing foundation stories. Not an actual affiliation.",
     isPlaceholder: true,
   },
   {
@@ -75,11 +75,11 @@ export const partners: Partner[] = [
     logoUrl: images.placeholders.partnerLogo("Uni Psych"),
     website: "#",
     description:
-      "Illustrative placeholder partner — a university department supporting counseling referrals. Not an actual affiliation.",
+      "Sample partner: a university department supporting counseling referrals. Not an actual affiliation.",
     isPlaceholder: true,
   },
 ];
 
 /** Disclaimer for partner section display. */
 export const PARTNERS_DISCLAIMER =
-  "Partner logos and names shown are placeholders for website development. They do not represent current or past affiliations.";
+  "Partner logos and names shown are placeholders. They do not represent current or past affiliations.";

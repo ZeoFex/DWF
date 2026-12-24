@@ -96,7 +96,7 @@ export const resources: Resource[] = [
     slug: "women-in-stem-ghana",
     title: "Women in STEM: Career Pathways in Ghana",
     description:
-      "An article profiling diverse STEM careers available in Ghana, entry requirements, and inspiring role models.",
+      "An article profiling diverse STEM careers available in Ghana, entry requirements and role models.",
     type: "article",
     topic: "career-development",
     href: "#",
@@ -156,7 +156,7 @@ export const resources: Resource[] = [
     slug: "financial-literacy-basics",
     title: "Financial Literacy Basics for Young Women",
     description:
-      "A beginner-friendly guide to saving, budgeting, and understanding mobile money — essential skills for independence.",
+      "A beginner-friendly guide to saving, budgeting, and understanding mobile money.",
     type: "pdf",
     topic: "career-development",
     href: "#",

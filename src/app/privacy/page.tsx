@@ -12,7 +12,7 @@ const lastUpdated = "July 20, 2026";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "Privacy Policy for Dr. Wynette's Foundation — how we collect, use, and protect personal information for visitors, donors, volunteers, and program participants in Ghana.",
+    "Privacy Policy for Dr. Wynette's Foundation: how we collect, use, and protect personal information for visitors, donors, volunteers, and program participants in Ghana.",
   openGraph: {
     title: "Privacy Policy | Dr. Wynette's Foundation",
     description:
@@ -52,7 +52,7 @@ export default function PrivacyPage() {
     <>
       <PageHero
         title="Privacy Policy"
-        description="Your privacy matters to us. This policy explains how Dr. Wynette's Foundation collects, uses, and protects personal information."
+        description="This policy explains how Dr. Wynette's Foundation collects, uses, and protects personal information."
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Privacy Policy" },
@@ -63,10 +63,9 @@ export default function PrivacyPage() {
         <Container>
           <div className="mx-auto max-w-3xl">
             <p className="rounded-xl bg-[#F0A070]/15 px-4 py-3 text-sm text-[#1E1E1E]/80">
-              <strong>Note:</strong> Contact details on this page (email, phone,
-              and address) are illustrative placeholders for website development.
-              Replace with verified foundation contact information before public
-              launch.
+              <strong>Note:</strong> The contact details on this page (email,
+              phone and address) are placeholders until the foundation confirms
+              them.
             </p>
 
             <p className="mt-8 text-sm text-[#1E1E1E]/60">
@@ -78,8 +77,8 @@ export default function PrivacyPage() {
                 <p>
                   Dr. Wynette&apos;s Foundation (&quot;we,&quot; &quot;us,&quot; or
                   &quot;our&quot;) is a nonprofit organization based in Accra,
-                  Ghana, dedicated to empowering girls through health, wellness,
-                  and opportunity. This Privacy Policy describes how we collect,
+                  Ghana, that supports girls through health education, wellness
+                  programs and career development. This Privacy Policy describes how we collect,
                   use, disclose, and safeguard personal information when you visit
                   our website, donate, volunteer, register for events, subscribe
                   to our newsletter, or otherwise interact with us.
@@ -255,8 +254,8 @@ export default function PrivacyPage() {
                   <li>Lodge a complaint with the Data Protection Commission of Ghana.</li>
                 </ul>
                 <p>
-                  To exercise these rights, contact us using the details in Section
-                  12 below.
+                  To exercise these rights, contact us using the details in
+                  Section 13 below.
                 </p>
               </PolicySection>
 

@@ -12,7 +12,7 @@ const lastUpdated = "July 20, 2026";
 export const metadata: Metadata = {
   title: "Terms & Conditions",
   description:
-    "Terms and Conditions for using the Dr. Wynette's Foundation website — donations, volunteering, content use, and legal terms governed by the laws of Ghana.",
+    "Terms and Conditions for using the Dr. Wynette's Foundation website, covering donations, volunteering and content use under the laws of Ghana.",
   openGraph: {
     title: "Terms & Conditions | Dr. Wynette's Foundation",
     description:
@@ -63,9 +63,8 @@ export default function TermsPage() {
         <Container>
           <div className="mx-auto max-w-3xl">
             <p className="rounded-xl bg-[#F0A070]/15 px-4 py-3 text-sm text-[#1E1E1E]/80">
-              <strong>Note:</strong> Contact details referenced in these terms are
-              illustrative placeholders for website development. Replace with
-              verified foundation information before public launch.
+              <strong>Note:</strong> The contact details in these terms are
+              placeholders until the foundation confirms them.
             </p>
 
             <p className="mt-8 text-sm text-[#1E1E1E]/60">
@@ -96,10 +95,9 @@ export default function TermsPage() {
                   Dr. Wynette&apos;s Foundation is a nonprofit organization supporting
                   young women and girls in Ghana through menstrual health
                   education, mental wellness programs, and career development
-                  initiatives. Content on this website — including impact figures,
-                  event schedules, partner logos, and testimonials — may include
-                  illustrative placeholder material marked as such until verified
-                  and updated for public launch.
+                  initiatives. Content on this website, including impact
+                  figures, event schedules, partner logos and testimonials, may
+                  include sample material until it is verified.
                 </p>
               </TermsSection>
 
@@ -150,7 +148,7 @@ export default function TermsPage() {
                   </li>
                   <li>
                     Tax deductibility of donations depends on your jurisdiction
-                    and the Foundation&apos;s registered status — consult a tax
+                    and the Foundation&apos;s registered status. Consult a tax
                     advisor for guidance.
                   </li>
                 </ul>
@@ -178,8 +176,8 @@ export default function TermsPage() {
 
               <TermsSection title="6. Intellectual Property">
                 <p>
-                  All content on this website — including text, graphics, logos,
-                  photographs, videos, and design elements — is owned by or licensed
+                  All content on this website, including text, graphics, logos,
+                  photographs, videos and design elements, is owned by or licensed
                   to Dr. Wynette&apos;s Foundation and protected by copyright and
                   other intellectual property laws.
                 </p>

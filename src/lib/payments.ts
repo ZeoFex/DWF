@@ -51,7 +51,7 @@ export async function processMockPayment(
     reference,
     providerRef: `mock_${input.paymentMethod}_${Date.now()}`,
     message:
-      "Mock payment recorded successfully. No real charge was made — payment processing is not live.",
+      "Mock payment recorded successfully. No real charge was made because payment processing is not live.",
     processedAt: new Date().toISOString(),
   };
 }

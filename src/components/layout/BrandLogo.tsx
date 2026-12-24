@@ -23,7 +23,7 @@ export function BrandLogo({
         "inline-flex items-center rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#46A0DC] focus-visible:ring-offset-2",
         className
       )}
-      aria-label={`${siteConfig.name} — Home`}
+      aria-label={`${siteConfig.name} home`}
     >
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img

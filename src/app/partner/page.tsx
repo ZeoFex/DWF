@@ -13,7 +13,7 @@ import { images } from "@/content";
 export const metadata: Metadata = {
   title: "Partner With Us",
   description:
-    "Partner with Dr. Wynette's Foundation — corporate sponsorship, school partnerships, in-kind donations, and community collaborations in Ghana.",
+    "Partner with Dr. Wynette's Foundation in Ghana through corporate sponsorship, school partnerships, in-kind donations or community work.",
 };
 
 const partnershipTypes = [
@@ -21,13 +21,13 @@ const partnershipTypes = [
     icon: Building2,
     title: "Corporate Sponsorship",
     description:
-      "Align your brand with meaningful community impact through campaign sponsorship, employee volunteering, and CSR initiatives.",
+      "Sponsor a campaign, send employees to volunteer or work with us on a CSR project.",
   },
   {
     icon: School,
     title: "School Partnerships",
     description:
-      "Bring menstrual health, wellness, and career programs to your students with co-designed curricula and trained facilitators.",
+      "Bring menstrual health, wellness, and career programs to your students. We plan the sessions with you and provide trained facilitators.",
   },
   {
     icon: Handshake,
@@ -42,7 +42,7 @@ export default function PartnerPage() {
     <>
       <PageHero
         title="Partner With Us"
-        description="Together, we can reach more girls with comprehensive health, wellness, and career support."
+        description="Help us reach more girls with health, wellness and career support."
         backgroundImage={images.gallery.communityOutreach}
         breadcrumbs={[
           { label: "Home", href: "/" },
@@ -55,7 +55,7 @@ export default function PartnerPage() {
         <Container>
           <SectionHeading
             title="Partnership Opportunities"
-            description="We welcome collaborations with businesses, schools, NGOs, and community leaders who share our commitment to empowering girls."
+            description="We work with businesses, schools, NGOs and community leaders who want to support girls."
             align="center"
             className="mb-12"
           />
@@ -88,7 +88,7 @@ export default function PartnerPage() {
           <div className="grid gap-12 lg:grid-cols-5">
             <div className="lg:col-span-2">
               <SectionHeading
-                title="Start a Conversation"
+                title="Send an Inquiry"
                 description="Tell us about your organization and how you'd like to partner. Our team will review your inquiry and respond within 5 business days."
               />
             </div>

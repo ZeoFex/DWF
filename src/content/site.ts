@@ -6,7 +6,7 @@ export const siteConfig: SiteConfig = {
   shortName: "DWF",
   tagline: "Empowering girls through health, wellness, and opportunity",
   description:
-    "Dr. Wynette's Foundation supports young women and girls in Ghana through menstrual health education, mental wellness programs, and career development initiatives — building confident, capable leaders in their communities.",
+    "Dr. Wynette's Foundation supports young women and girls in Ghana through menstrual health education, mental wellness programs, and career development initiatives.",
   contact: {
     email: "info@drwynettesfoundation.org",
     phone: "+233 24 XXX XXXX",
@@ -54,7 +54,7 @@ export const siteConfig: SiteConfig = {
     },
   ],
   announcementBar: {
-    text: "Join our 1000 Girl Project — help us reach 1,000 girls with health kits and mentorship this year. Learn more →",
+    text: "Join our 1000 Girl Project. Help us reach 1,000 girls with health kits and mentorship this year. Learn more",
     href: "/projects/1000-girl-project",
     dismissible: true,
   },

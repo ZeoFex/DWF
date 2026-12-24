@@ -164,7 +164,7 @@ export default async function ProgramDetailPage({
             ))}
           </ul>
           <p className="mx-auto mt-8 max-w-xl text-center text-xs text-[#1E1E1E]/50">
-            Figures are illustrative placeholders for website development.
+            These are sample figures.
           </p>
         </Container>
       </section>
@@ -197,7 +197,7 @@ export default async function ProgramDetailPage({
         <Container>
           <SectionHeading
             title="Program in Action"
-            description="Moments from workshops, outreach events, and community engagement."
+            description="Photos from workshops and outreach events."
             className="mb-10"
           />
           <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:gap-4">
@@ -286,7 +286,7 @@ export default async function ProgramDetailPage({
 
       <CtaSection
         title={`Support ${program.title}`}
-        description="Help us reach more girls with dignity-centered programs. Donate, volunteer, or partner with us today."
+        description="Help us reach more girls. Donate, volunteer, or partner with us today."
       />
     </>
   );

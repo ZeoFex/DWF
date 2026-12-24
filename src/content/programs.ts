@@ -7,28 +7,28 @@ export const programs: Program[] = [
     slug: "menstrual-health",
     title: "Menstrual Health & Dignity",
     shortDescription:
-      "Breaking stigma and ensuring every girl has access to education, supplies, and safe spaces to manage menstruation with confidence.",
+      "We teach girls about menstruation, provide pads and other supplies, and work to end the stigma around periods.",
     intro:
-      "Our Menstrual Health & Dignity program equips girls with knowledge, reusable and disposable supplies, and school-based support systems so that periods never become a barrier to learning or self-worth. We work alongside teachers, parents, and community leaders to normalize conversations about menstrual health.",
+      "Our Menstrual Health & Dignity program gives girls accurate information, reusable and disposable supplies, and support at school, so that a period does not keep them out of class. We work with teachers, parents and community leaders to make menstrual health easier to talk about.",
     problem:
-      "Across Ghana, many girls miss school during menstruation due to lack of supplies, inadequate facilities, and persistent stigma. Without accurate information and consistent access to products, girls face embarrassment, isolation, and interrupted education — often dropping out altogether.",
+      "Across Ghana, many girls miss school during menstruation because they lack supplies, their schools have poor facilities, and the subject carries stigma. Girls without accurate information or regular access to products face embarrassment and isolation, and often drop out altogether.",
     activities: [
       "School-based menstrual health workshops for girls and mixed-gender peer educators",
       "Distribution of dignity kits containing pads, soap, underwear, and informational materials",
-      "Training sessions for teachers and school nurses on supportive, stigma-free responses",
+      "Training sessions for teachers and school nurses on how to support girls without shaming them",
       "Community dialogues with parents and faith leaders to challenge harmful myths",
       "Advocacy for improved washroom facilities and pad disposal systems in partner schools",
-      "Peer ambassador clubs that sustain conversations year-round",
+      "Peer ambassador clubs that keep the conversation going all year",
     ],
     beneficiaries:
-      "Primary focus on girls aged 10–18 in public and community schools across Greater Accra and Eastern Region. Secondary beneficiaries include teachers, parents, and male peers who participate in allyship sessions.",
+      "Primary focus on girls aged 10–18 in public and community schools across Greater Accra and Eastern Region. Secondary beneficiaries include teachers, parents, and male peers who join sessions on supporting girls.",
     approach:
-      "We combine evidence-based health education with practical supply provision and sustained community engagement. Programs are co-designed with school leadership and evaluated through attendance tracking, confidence surveys, and qualitative feedback — always centering dignity over charity.",
+      "We combine evidence-based health education, supplies and regular work in the community. We plan each program with the school's leadership and check results through attendance records, confidence surveys and feedback.",
     stats: [
-      { label: "Girls reached (illustrative)", value: "2,400+", isIllustrative: true },
-      { label: "Schools partnered (illustrative)", value: "18", isIllustrative: true },
-      { label: "Dignity kits distributed (illustrative)", value: "3,200", isIllustrative: true },
-      { label: "Peer ambassadors trained (illustrative)", value: "96", isIllustrative: true },
+      { label: "Girls reached (sample)", value: "2,400+", isIllustrative: true },
+      { label: "Schools partnered (sample)", value: "18", isIllustrative: true },
+      { label: "Dignity kits distributed (sample)", value: "3,200", isIllustrative: true },
+      { label: "Peer ambassadors trained (sample)", value: "96", isIllustrative: true },
     ],
     relatedProjectSlugs: ["1000-girl-project", "pad-drive-accra", "rural-outreach-eastern"],
     galleryImageUrls: [...images.programs.menstrualHealth.gallery],
@@ -82,11 +82,11 @@ export const programs: Program[] = [
     slug: "mental-health",
     title: "Mental Health & Wellness",
     shortDescription:
-      "Creating safe spaces for emotional wellbeing, resilience, and peer support so girls can thrive academically and personally.",
+      "Group sessions, peer support and counseling referrals that help girls look after their emotional wellbeing.",
     intro:
-      "Our Mental Health & Wellness program addresses the emotional pressures facing young women — from academic stress and family expectations to social media and trauma. We provide counseling referrals, group support circles, and wellness literacy that empowers girls to seek help without shame.",
+      "Our Mental Health & Wellness program helps young women deal with academic stress, family expectations, social media and trauma. We offer counseling referrals and group support circles, and we teach girls about mental health so they can ask for help without shame.",
     problem:
-      "Mental health challenges among adolescents in Ghana are often unrecognized or dismissed. Girls face unique pressures around appearance, performance, and safety, yet access to youth-friendly counseling remains limited. Stigma prevents early intervention and leaves many struggling in silence.",
+      "Mental health challenges among adolescents in Ghana are often unrecognized or dismissed. Girls face unique pressures around appearance, performance, and safety, yet counseling for young people is limited. Stigma stops many from getting help early.",
     activities: [
       "Weekly wellness circles facilitated by trained counselors and peer mentors",
       "Stress management and mindfulness workshops tailored for exam seasons",
@@ -96,14 +96,14 @@ export const programs: Program[] = [
       "Parent workshops on supporting adolescent emotional development",
     ],
     beneficiaries:
-      "Girls aged 12–22 in secondary schools, youth groups, and community centers. Programs also engage parents, educators, and volunteer mentors who form the support ecosystem.",
+      "Girls aged 12–22 in secondary schools, youth groups, and community centers. Programs also engage parents, educators, and volunteer mentors.",
     approach:
-      "We prioritize trauma-informed, culturally sensitive facilitation. Sessions are voluntary, confidential where possible, and grounded in strengths-based psychology. We never replace clinical care — we bridge girls to professional support while building everyday coping skills.",
+      "Our facilitators are trained to work with trauma and to respect local culture. Sessions are voluntary, confidential where possible, and build on each girl's strengths. We do not replace clinical care. We refer girls to professional support and teach everyday coping skills.",
     stats: [
-      { label: "Wellness sessions held (illustrative)", value: "340+", isIllustrative: true },
-      { label: "Girls in support circles (illustrative)", value: "580", isIllustrative: true },
-      { label: "Counselor referrals made (illustrative)", value: "72", isIllustrative: true },
-      { label: "Educators trained (illustrative)", value: "45", isIllustrative: true },
+      { label: "Wellness sessions held (sample)", value: "340+", isIllustrative: true },
+      { label: "Girls in support circles (sample)", value: "580", isIllustrative: true },
+      { label: "Counselor referrals made (sample)", value: "72", isIllustrative: true },
+      { label: "Educators trained (sample)", value: "45", isIllustrative: true },
     ],
     relatedProjectSlugs: ["mentor-circle-2025", "1000-girl-project"],
     galleryImageUrls: [...images.programs.mentalHealth.gallery],
@@ -156,11 +156,11 @@ export const programs: Program[] = [
     slug: "career-development",
     title: "Career Development & Leadership",
     shortDescription:
-      "Opening pathways to education, skills training, and mentorship so girls can envision and pursue bold futures.",
+      "Mentorship, skills training and career guidance for girls and young women.",
     intro:
-      "Our Career Development & Leadership program connects girls with mentors, skills workshops, and exposure to diverse career paths — from STEM and entrepreneurship to healthcare and the arts. We believe every girl deserves someone who sees her potential and helps her plan for it.",
+      "Our Career Development & Leadership program connects girls with mentors, skills workshops, and people working in fields such as STEM, business, healthcare and the arts. We believe every girl should have someone who helps her plan for her future.",
     problem:
-      "Gender gaps in education and employment persist in Ghana, particularly in rural and low-income communities. Many girls lack role models, career guidance, and practical skills training. Without mentorship and exposure, talented young women never discover opportunities aligned with their abilities.",
+      "Gender gaps in education and employment persist in Ghana, particularly in rural and low-income communities. Many girls lack role models, career guidance, and practical skills training. Without them, talented young women may never hear about opportunities that suit them.",
     activities: [
       "One-on-one and group mentorship matching with professional women",
       "Skills workshops: public speaking, CV writing, digital literacy, and financial basics",
@@ -172,12 +172,12 @@ export const programs: Program[] = [
     beneficiaries:
       "Girls and young women aged 14–24, with priority for students from underserved communities who demonstrate motivation but lack access to professional networks.",
     approach:
-      "Mentorship is the heart of this program. We carefully match mentors and mentees, provide structured curricula, and track progress through goal-setting sessions. Partnerships with universities and employers ensure exposure is authentic, not performative.",
+      "Most of this program is mentorship. We match mentors and mentees, give them a set curriculum, and track progress through goal-setting sessions. Universities and employers we partner with let girls see real workplaces and courses.",
     stats: [
-      { label: "Mentorship pairs active (illustrative)", value: "120", isIllustrative: true },
-      { label: "Workshops delivered (illustrative)", value: "85", isIllustrative: true },
-      { label: "Scholarship applications supported (illustrative)", value: "64", isIllustrative: true },
-      { label: "Partner professionals (illustrative)", value: "40+", isIllustrative: true },
+      { label: "Mentorship pairs active (sample)", value: "120", isIllustrative: true },
+      { label: "Workshops delivered (sample)", value: "85", isIllustrative: true },
+      { label: "Scholarship applications supported (sample)", value: "64", isIllustrative: true },
+      { label: "Partner professionals (sample)", value: "40+", isIllustrative: true },
     ],
     relatedProjectSlugs: ["stem-girls-workshop", "mentor-circle-2025", "1000-girl-project"],
     galleryImageUrls: [...images.programs.careerDevelopment.gallery],
@@ -205,7 +205,7 @@ export const programs: Program[] = [
       {
         id: "cd-t1",
         quote:
-          "My mentor helped me apply for a scholarship I didn't know existed. I'm now studying nursing — something I never thought was possible.",
+          "My mentor helped me apply for a scholarship I didn't know existed. I'm now studying nursing, something I never thought was possible.",
         author: "Abena O.",
         role: "Program Graduate",
         organization: "University of Ghana",

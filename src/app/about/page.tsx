@@ -24,7 +24,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Learn about Dr. Wynette's Foundation — our story, vision, mission, values, and the team working to empower girls across Ghana.",
+    "Learn about Dr. Wynette's Foundation: our story, vision, mission, values and team.",
 };
 
 const valueIconMap = {
@@ -62,7 +62,7 @@ export default async function AboutPage() {
     <>
       <PageHero
         title="About Dr. Wynette's Foundation"
-        description="Rooted in dignity, driven by community, and committed to every girl's right to health, wellness, and opportunity."
+        description="We support girls in Ghana with health education, mental wellness programs and career guidance."
         backgroundImage={images.hero.about}
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "About" }]}
       />
@@ -226,7 +226,7 @@ export default async function AboutPage() {
           <SectionHeading
             eyebrow="Our Team"
             title="The People Behind the Mission"
-            description="Dedicated professionals and volunteers working together to empower girls across Ghana."
+            description="The staff and volunteers who run our programs across Ghana."
             align="center"
             className="mb-12"
           />

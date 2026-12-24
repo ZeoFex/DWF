@@ -175,7 +175,7 @@ export function MediaDropField({
               {loading ? "Uploading…" : prompt}
             </p>
             <p className="mt-0.5 text-xs text-[#1E1E1E]/45">
-              {formats} — max {maxLabel}
+              {formats}, max {maxLabel}
             </p>
           </div>
         </div>

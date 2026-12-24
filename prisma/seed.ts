@@ -57,7 +57,7 @@ async function main() {
       hoursNote:
         "Office visits are by appointment. WhatsApp messages are typically answered within 24 hours on business days.",
       announcementText:
-        "Join our 1000 Girl Project — help us reach 1,000 girls with health kits and mentorship this year. Learn more →",
+        "Join our 1000 Girl Project. Help us reach 1,000 girls with health kits and mentorship this year. Learn more",
       announcementHref: "/projects/1000-girl-project",
       announcementActive: true,
       socialLinks: [
@@ -70,11 +70,11 @@ async function main() {
       heroHeadline:
         "Empowering Communities Through Health Education, Menstrual Dignity and Youth Development.",
       heroSupporting:
-        "Dr. Wynette's Foundation is committed to improving lives through menstrual health education, mental health awareness, career development, and community outreach.",
+        "Dr. Wynette's Foundation works on menstrual health education, mental health awareness, career development and community outreach.",
       heroImageUrl:
         "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1600&q=80",
       aboutPreview:
-        "We exist to ensure every girl can learn, lead, and thrive — with dignity, mental wellness support, and clear pathways to opportunity.",
+        "We help girls stay in school with menstrual health education, mental wellness support and career guidance.",
       aboutImageUrl:
         "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=1600&q=80",
     },
@@ -85,9 +85,9 @@ async function main() {
       slug: "menstrual-health",
       title: "Menstrual Health & Dignity",
       shortDescription:
-        "Breaking stigma and ensuring every girl has access to education, supplies, and safe spaces to manage menstruation with confidence.",
+        "We teach girls about menstruation, provide pads and other supplies, and work to end the stigma around periods.",
       intro:
-        "Our Menstrual Health & Dignity program equips girls with knowledge, supplies, and school-based support systems so periods never become a barrier to learning.",
+        "Our Menstrual Health & Dignity program gives girls information, supplies and support at school so that a period does not keep them out of class.",
       problem:
         "Many girls miss school during menstruation due to lack of supplies, inadequate facilities, and stigma.",
       activities: [
@@ -97,7 +97,7 @@ async function main() {
         "Community dialogues",
       ],
       beneficiaries: "Girls aged 10–18 in partner schools across Greater Accra and Eastern Region.",
-      approach: "Education, supply provision, and sustained community engagement centered on dignity.",
+      approach: "Education, supplies and regular work in the community.",
       stats: [
         { label: "Girls reached", value: "2,400+" },
         { label: "Schools partnered", value: "18" },
@@ -114,9 +114,9 @@ async function main() {
       slug: "mental-health",
       title: "Mental Health & Wellness",
       shortDescription:
-        "Safe spaces, peer support, and practical tools that help young people care for their emotional wellbeing.",
+        "Group sessions, peer support and practical tools that help young people look after their emotional wellbeing.",
       intro:
-        "We normalize conversations about mental health and connect youth to supportive adults and peer networks.",
+        "We help young people talk about mental health and connect them with adults and peers who can support them.",
       problem:
         "Young people often lack trusted spaces to discuss stress, anxiety, and emotional challenges.",
       activities: [
@@ -126,7 +126,7 @@ async function main() {
         "Stress management workshops",
       ],
       beneficiaries: "Students, teachers, and caregivers in partner communities.",
-      approach: "Peer-led wellness, adult capacity building, and referral pathways.",
+      approach: "Peer-led sessions, training for adults and referrals.",
       stats: [
         { label: "Wellness sessions", value: "180+" },
         { label: "Youth participants", value: "1,100+" },
@@ -143,7 +143,7 @@ async function main() {
       slug: "career-development",
       title: "Career Development & Leadership",
       shortDescription:
-        "Mentorship, skills workshops, and leadership pathways that help girls imagine and pursue meaningful careers.",
+        "Mentorship, skills workshops and career guidance for girls and young women.",
       intro:
         "We connect girls with mentors, skills training, and exposure to careers in STEM, entrepreneurship, and public service.",
       problem:
@@ -155,7 +155,7 @@ async function main() {
         "Leadership clubs",
       ],
       beneficiaries: "Secondary school girls and young women seeking career guidance.",
-      approach: "Mentorship plus practical skills and community celebration of girl leaders.",
+      approach: "Mentorship and practical skills, with community events that celebrate girls who lead.",
       stats: [
         { label: "Mentorship pairs", value: "210+" },
         { label: "Workshops delivered", value: "64" },
@@ -185,7 +185,7 @@ async function main() {
       slug: "1000-girl-project",
       title: "1000 Girl Project",
       shortDescription:
-        "Flagship campaign to reach 1,000 girls with health kits, mentorship, and school support.",
+        "Main campaign to reach 1,000 girls with health kits, mentorship, and school support.",
       status: ProjectStatus.ACTIVE,
       featured: true,
       goal: 150000,
@@ -205,8 +205,8 @@ async function main() {
         "School wellness workshops",
       ],
       impact: [
-        "642 girls enrolled (illustrative)",
-        "12 partner schools engaged (illustrative)",
+        "642 girls enrolled (sample)",
+        "12 partner schools engaged (sample)",
       ],
       sponsors: [],
       updates: [
@@ -234,7 +234,7 @@ async function main() {
       excerpt:
         "Our flagship campaign has reached 642 girls across 12 partner schools.",
       content:
-        "When we launched the 1000 Girl Project, we set an ambitious goal to reach 1,000 girls with health kits, mentorship, and school support.\n\nToday we celebrate 642 girls enrolled — an illustrative milestone reflecting the dedication of our team, volunteers, and donors.\n\n(Illustrative content for CMS seeding.)",
+        "When we launched the 1000 Girl Project, we set a goal to reach 1,000 girls with health kits, mentorship, and school support.\n\nToday 642 girls are enrolled (sample figure). Thank you to our team, volunteers and donors.\n\n(Sample content.)",
       category: "programs",
       author: "Akosua Frimpong",
       imageUrl:
@@ -267,7 +267,7 @@ async function main() {
       id: "seed-founder",
       name: "Dr. Wynette Mensah",
       role: "Founder & Executive Director",
-      bio: "Dr. Wynette Mensah founded Dr. Wynette's Foundation to create dignity-centered programs addressing health, wellness, and career pathways for girls in Ghana. (Illustrative public-facing bio.)",
+      bio: "Dr. Wynette Mensah founded Dr. Wynette's Foundation to run health, wellness and career programs for girls in Ghana. (Sample bio.)",
       imageUrl:
         "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=600&q=80",
       isFounder: true,

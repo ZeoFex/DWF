@@ -133,7 +133,7 @@ export function GalleryUrlsField({
           {loading ? "Uploading…" : "Click or drop photos for the slideshow"}
         </p>
         <p className="text-xs text-[#1E1E1E]/45">
-          JPEG, PNG, WebP or GIF — max 5MB each. These show on the public page.
+          JPEG, PNG, WebP or GIF, max 5MB each. These show on the public page.
         </p>
         <input
           ref={fileInputRef}

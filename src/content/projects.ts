@@ -19,7 +19,7 @@ export const projects: Project[] = [
       end: "2026-12-31",
       milestones: [
         { date: "2025-03-01", label: "Campaign launch and first 100 girls enrolled" },
-        { date: "2025-06-15", label: "Mid-year review — 350 girls reached" },
+        { date: "2025-06-15", label: "Mid-year review: 350 girls reached" },
         { date: "2025-09-01", label: "Expanded to Eastern Region partner schools" },
         { date: "2026-01-01", label: "Target: 750 girls with full program support" },
         { date: "2026-12-31", label: "Goal: 1,000 girls supported across all three programs" },
@@ -32,8 +32,8 @@ export const projects: Project[] = [
       "Mental Health Awareness",
     ],
     impact: [
-      "315 pupils enrolled (illustrative)",
-      "3 partner schools engaged (illustrative)",
+      "315 pupils enrolled (sample)",
+      "3 partner schools engaged (sample)",
     ],
     sponsors: [
       {
@@ -104,9 +104,9 @@ export const projects: Project[] = [
       "Social media awareness campaign on menstrual dignity",
     ],
     impact: [
-      "480 girls received three-month supply kits (illustrative)",
+      "480 girls received three-month supply kits (sample)",
       "2,400 individual pad packs collected through community donations",
-      "35 recurring monthly donors enrolled (illustrative)",
+      "35 recurring monthly donors enrolled (sample)",
     ],
     sponsors: [
       {
@@ -133,7 +133,7 @@ export const projects: Project[] = [
     slug: "mentor-circle-2025",
     title: "Mentor Circle 2025",
     shortDescription:
-      "Matching 100 girls with professional women mentors for a year-long journey of guidance, goal-setting, and growth.",
+      "Matching 100 girls with professional women who will mentor them for a year.",
     status: "active",
     featured: false,
     goal: 60000,
@@ -157,9 +157,9 @@ export const projects: Project[] = [
       "End-of-program showcase where mentees present their goals achieved",
     ],
     impact: [
-      "78 active mentorship pairs (illustrative, scaling to 100)",
-      "92% mentee retention through mid-program (illustrative)",
-      "40 volunteer mentors from diverse professional backgrounds",
+      "78 active mentorship pairs (sample, growing to 100)",
+      "92% mentee retention through mid-program (sample)",
+      "40 volunteer mentors from different professions",
     ],
     sponsors: [
       {
@@ -186,7 +186,7 @@ export const projects: Project[] = [
     slug: "stem-girls-workshop",
     title: "STEM Girls Workshop Series",
     shortDescription:
-      "Hands-on science, technology, and engineering workshops designed to spark curiosity and confidence in STEM fields.",
+      "Hands-on science, technology and engineering workshops for girls.",
     status: "upcoming",
     featured: false,
     goal: 35000,
@@ -210,8 +210,8 @@ export const projects: Project[] = [
       "Take-home learning kits for continued exploration",
     ],
     impact: [
-      "Target: 60 girls across two cohorts (illustrative projection)",
-      "Partnership with local tech hub for lab space (illustrative)",
+      "Target: 60 girls across two cohorts (sample projection)",
+      "Partnership with local tech hub for lab space (sample)",
     ],
     sponsors: [],
     updates: [
@@ -232,7 +232,7 @@ export const projects: Project[] = [
     slug: "rural-outreach-eastern",
     title: "Eastern Region Rural Outreach",
     shortDescription:
-      "Bringing menstrual health education and dignity kits to girls in rural Eastern Region communities with limited access to services.",
+      "Menstrual health education and dignity kits for girls in rural Eastern Region communities with few services.",
     status: "completed",
     featured: false,
     goal: 40000,
@@ -252,13 +252,13 @@ export const projects: Project[] = [
     activities: [
       "Mobile outreach teams visiting 10 rural schools",
       "Dignity kit distribution and health education sessions",
-      "Training local peer ambassadors for sustainability",
+      "Training local peer ambassadors to carry on the work",
       "Community meetings with traditional leaders and parents",
     ],
     impact: [
-      "520 girls reached across 10 schools (illustrative final count)",
-      "100% of partner schools received ambassador training (illustrative)",
-      "Local sustainability plan adopted by 8 community committees",
+      "520 girls reached across 10 schools (sample final count)",
+      "100% of partner schools received ambassador training (sample)",
+      "Local plan to continue the work adopted by 8 community committees",
     ],
     sponsors: [
       {
@@ -270,7 +270,7 @@ export const projects: Project[] = [
     updates: [
       {
         date: "2024-12-01",
-        title: "Project Complete — Impact Report Published",
+        title: "Project Complete: Impact Report Published",
         summary: "Our Eastern Region outreach exceeded its enrollment target. Full impact report available for download on our Impact page.",
       },
     ],

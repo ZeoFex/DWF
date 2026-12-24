@@ -188,7 +188,7 @@ export function DonationForm({
           <AlertTriangle className="h-6 w-6 shrink-0 text-[#F0A070]" aria-hidden="true" />
           <div>
             <h3 className="font-serif text-xl font-semibold text-[#1E1E1E]">
-              Demo Confirmation — No Payment Processed
+              Demo Confirmation: No Payment Processed
             </h3>
             <p className="mt-2 text-sm text-[#1E1E1E]/80">
               {paymentIntent.message}
@@ -330,7 +330,7 @@ export function DonationForm({
           <AlertTriangle className="h-5 w-5 shrink-0 text-[#8a6d1a]" aria-hidden="true" />
           <div>
             <p className="text-sm font-semibold text-[#1E1E1E]">
-              Demo Mode — Payments Not Live
+              Demo Mode: Payments Not Live
             </p>
             <p className="mt-1 text-sm text-[#1E1E1E]/70">{PAYMENT_DISCLAIMER}</p>
           </div>

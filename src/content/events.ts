@@ -6,13 +6,13 @@ export const events: Event[] = [
   {
     id: "evt-upcoming-1",
     slug: "1000-girl-launch-gala-2026",
-    title: "1000 Girl Project — Mid-Campaign Celebration",
+    title: "1000 Girl Project: Mid-Campaign Celebration",
     category: "fundraiser",
     date: "2026-02-14",
     time: "6:00 PM – 9:00 PM",
     location: "Alisa Hotel, North Ridge, Accra",
     description:
-      "Join us for an evening celebrating the progress of our flagship 1000 Girl Project. Enjoy dinner, live music, and stories from girls and mentors whose lives have been touched by the foundation. Funds raised support the next cohort of enrollees. (Illustrative event — confirm details before promotion.)",
+      "An evening to celebrate the progress of our 1000 Girl Project, with dinner, live music and stories from girls and mentors. The money raised supports the next group of girls. (Sample event. Details are not confirmed.)",
     registrationRequired: true,
     registrationUrl: "/events/1000-girl-launch-gala-2026/register",
     imageUrl: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1200&q=80",
@@ -22,13 +22,13 @@ export const events: Event[] = [
   {
     id: "evt-upcoming-2",
     slug: "volunteer-orientation-march-2026",
-    title: "Volunteer Orientation — Spring 2026",
+    title: "Volunteer Orientation: Spring 2026",
     category: "training",
     date: "2026-03-08",
     time: "10:00 AM – 1:00 PM",
     location: "Dr. Wynette's Foundation Office, East Legon, Accra",
     description:
-      "New and returning volunteers are invited to our quarterly orientation. Learn about program updates, safeguarding policies, and sign up for upcoming workshop and outreach opportunities. Light refreshments provided. (Illustrative event.)",
+      "New and returning volunteers are invited to our quarterly orientation. Learn about program updates, safeguarding policies, and sign up for upcoming workshop and outreach opportunities. Light refreshments provided. (Sample event.)",
     registrationRequired: true,
     registrationUrl: "/events/volunteer-orientation-march-2026/register",
     imageUrl: "https://images.unsplash.com/photo-1559027617-c481c8a0a0a0?w=1200&q=80",
@@ -44,7 +44,7 @@ export const events: Event[] = [
     time: "9:00 AM – 3:00 PM",
     location: "Ghana International School, Cantonments, Accra",
     description:
-      "A full-day training for teachers, school nurses, and administrators on creating stigma-free environments and responding supportively to students' menstrual health needs. Certificate of participation provided. (Illustrative event.)",
+      "A full-day training for teachers, school nurses, and administrators on supporting students with their menstrual health and ending stigma at school. Certificate of participation provided. (Sample event.)",
     registrationRequired: true,
     registrationUrl: "/events/menstrual-health-workshop-april-2026/register",
     imageUrl: images.programs.menstrualHealth.hero,
@@ -54,13 +54,13 @@ export const events: Event[] = [
   {
     id: "evt-upcoming-4",
     slug: "community-outreach-tema-may-2026",
-    title: "Community Outreach Day — Tema",
+    title: "Community Outreach Day: Tema",
     category: "outreach",
     date: "2026-05-10",
     time: "8:00 AM – 2:00 PM",
     location: "Community Center, Tema Community 4",
     description:
-      "Volunteers and staff will host a community health fair featuring dignity kit distribution, wellness information booths, and career guidance sessions for girls and parents. Open to the public. (Illustrative event.)",
+      "Volunteers and staff will host a community health fair featuring dignity kit distribution, wellness information booths, and career guidance sessions for girls and parents. Open to the public. (Sample event.)",
     registrationRequired: false,
     imageUrl: images.gallery.communityOutreach,
     isPast: false,
@@ -75,7 +75,7 @@ export const events: Event[] = [
     time: "10:00 AM – 4:00 PM",
     location: "Makola Market Area, Accra",
     description:
-      "Our community pad drive launched with collection stations across Accra. Volunteers gathered over 1,200 pad packs in a single day — an illustrative milestone that fueled distributions through the rest of the year.",
+      "Our community pad drive launched with collection stations across Accra. Volunteers gathered over 1,200 pad packs in a single day (sample figure), which supplied our distributions for the rest of the year.",
     registrationRequired: false,
     imageUrl: images.projects.padDrive,
     galleryImageUrls: [
@@ -95,7 +95,7 @@ export const events: Event[] = [
     time: "2:00 PM – 5:00 PM",
     location: "Partner School Auditorium, Tema",
     description:
-      "Forty-eight girls graduated from our year-long wellness circle program, sharing personal reflections and receiving certificates. Parents and counselors joined the celebration. (Illustrative past event.)",
+      "Forty-eight girls graduated from our year-long wellness circle program, sharing personal reflections and receiving certificates. Parents and counselors joined the celebration. (Sample past event.)",
     registrationRequired: false,
     imageUrl: images.programs.mentalHealth.gallery[0],
     galleryImageUrls: [
@@ -115,7 +115,7 @@ export const events: Event[] = [
     time: "9:00 AM – 12:00 PM",
     location: "Dr. Wynette's Foundation Office, East Legon, Accra",
     description:
-      "Seventy-eight girls met their mentors for the first time at our annual matching event. Icebreakers, goal-setting sessions, and a shared lunch kicked off the Mentor Circle 2025 program. (Illustrative past event.)",
+      "Seventy-eight girls met their mentors for the first time at our annual matching event. Icebreakers, goal-setting sessions, and a shared lunch kicked off the Mentor Circle 2025 program. (Sample past event.)",
     registrationRequired: true,
     imageUrl: images.projects.mentorCircle,
     galleryImageUrls: [
