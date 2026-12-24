@@ -28,7 +28,7 @@ import { getPublicFeaturedProject } from "@/lib/public-projects";
 export const metadata: Metadata = {
   title: "Home",
   description:
-    "Dr. Wynette's Foundation empowers girls in Ghana through menstrual health education, mental wellness programs, and career development. Donate, volunteer, or partner with us today.",
+    "Dr. Wynette's Foundation supports girls in Ghana through menstrual health education, mental wellness programs, and career development. Donate, volunteer, or partner with us today.",
 };
 
 export const dynamic = "force-dynamic";
@@ -85,9 +85,9 @@ export default async function HomePage() {
               </Button>
             </div>
             <p className="mt-8 text-sm font-medium text-white/80">
-              Trusted by schools, volunteers, and community partners across Ghana
+              Working with schools, volunteers and community partners across Ghana
               · {impactData.statistics[0].value.toLocaleString()}
-              {impactData.statistics[0].suffix} girls reached (illustrative)
+              {impactData.statistics[0].suffix} girls reached (sample figure)
             </p>
           </div>
         </Container>
@@ -109,16 +109,15 @@ export default async function HomePage() {
             <div>
               <SectionHeading
                 eyebrow="About Us"
-                title="Building Confident, Capable Leaders"
-                description="Dr. Wynette's Foundation meets girls where they are — with health education, emotional support, and career opportunities designed to work together. We believe dignity, not charity, is the foundation of lasting change."
+                title="Who We Are"
+                description="Dr. Wynette's Foundation gives girls health education, emotional support and career guidance, and treats every girl with dignity."
               />
               <p className="mt-4 text-[#1E1E1E]/75 leading-relaxed">
-                From dignity kit distributions to mentorship circles and STEM
-                workshops, our integrated approach ensures no girl&apos;s potential
-                is left unrealized because of preventable barriers.
+                Our work includes dignity kit distributions, mentorship circles
+                and STEM workshops.
               </p>
               <Button href="/about" variant="secondary" className="mt-6">
-                Discover Our Story
+                Read Our Story
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Button>
             </div>
@@ -131,8 +130,8 @@ export default async function HomePage() {
         <Container>
           <SectionHeading
             eyebrow="Our Programs"
-            title="Three Pillars of Holistic Support"
-            description="Each program addresses a critical need while connecting to our broader mission of empowering girls through health, wellness, and opportunity."
+            title="Our Three Programs"
+            description="Menstrual health, mental wellness and career development."
             align="center"
             className="mb-12"
           />
@@ -151,8 +150,8 @@ export default async function HomePage() {
         <Container>
           <SectionHeading
             eyebrow="Our Impact"
-            title="Making a Difference Together"
-            description="Every number represents a girl, a school, or a community touched by collective action."
+            title="Our Work in Numbers"
+            description="The girls, schools and communities we work with."
             align="center"
             className="mb-12"
           />
@@ -202,7 +201,7 @@ export default async function HomePage() {
                           <strong className="text-[#1E1E1E]">
                             {featuredProject.girlsSupported.toLocaleString()}
                           </strong>{" "}
-                          girls currently supported (illustrative)
+                          girls currently supported (sample figure)
                         </p>
                       )}
                     </div>
@@ -259,7 +258,7 @@ export default async function HomePage() {
                   I know how to manage and I don&apos;t feel ashamed anymore.&rdquo;
                 </p>
                 <footer className="mt-4 text-sm text-[#1E1E1E]/60">
-                  — Ama K., Student · Partner School, Accra (illustrative)
+                  Ama K., Student · Partner School, Accra (sample quote)
                 </footer>
               </blockquote>
               <Link
@@ -283,7 +282,7 @@ export default async function HomePage() {
           <SectionHeading
             eyebrow="Latest News"
             title="Updates From the Foundation"
-            description="Stay informed about our programs, events, and community impact."
+            description="News about our programs and events."
             align="center"
             className="mb-12"
           />

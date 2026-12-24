@@ -19,14 +19,14 @@ import { images } from "@/content";
 export const metadata: Metadata = {
   title: "Get Involved",
   description:
-    "Join Dr. Wynette's Foundation — volunteer your time, partner with us, donate to our campaigns, or sponsor a girl's journey.",
+    "Volunteer with Dr. Wynette's Foundation, partner with us, donate to our campaigns or sponsor a girl.",
 };
 
 const participationOptions = [
   {
     title: "Volunteer",
     description:
-      "Join our team of dedicated volunteers supporting workshops, kit assembly, mentorship, and community outreach across Ghana.",
+      "Join our volunteers and help with workshops, kit assembly, mentorship, and community outreach across Ghana.",
     href: "/volunteer",
     icon: HandHeart,
     cta: "Apply to Volunteer",
@@ -44,7 +44,7 @@ const participationOptions = [
   {
     title: "Donate",
     description:
-      "Your financial support funds dignity kits, wellness programs, mentorship matches, and career development workshops for girls who need them most.",
+      "Your money pays for dignity kits, wellness programs, mentorship and career workshops for girls.",
     href: "/donate",
     icon: Heart,
     cta: "Make a Donation",
@@ -56,7 +56,7 @@ const sponsorOptions = [
   {
     title: "Sponsor a Girl",
     description:
-      "Provide comprehensive support for one girl — including health kits, mentorship sessions, and school-based workshops for a full program year.",
+      "Support one girl for a full program year with health kits, mentorship sessions and workshops at school.",
     href: "/donate",
     icon: Users,
     cta: "Sponsor a Girl",
@@ -64,7 +64,7 @@ const sponsorOptions = [
   {
     title: "Corporate Sponsorship",
     description:
-      "Align your organization with meaningful community impact through campaign sponsorship, employee volunteering, and branded partnership opportunities.",
+      "Your organization can sponsor a campaign, send employees to volunteer or set up a branded partnership with us.",
     href: "/partner",
     icon: Building2,
     cta: "Explore Corporate Options",
@@ -72,7 +72,7 @@ const sponsorOptions = [
   {
     title: "Fund an Outreach Event",
     description:
-      "Sponsor a community health fair, pad drive, or wellness workshop — bringing direct support to underserved neighborhoods.",
+      "Sponsor a community health fair, pad drive, or wellness workshop in an underserved neighborhood.",
     href: "/donate",
     icon: HandHeart,
     cta: "Fund an Event",
@@ -84,7 +84,7 @@ export default function GetInvolvedPage() {
     <>
       <PageHero
         title="Get Involved"
-        description="Every contribution — time, partnership, or funding — helps us reach more girls with dignity-centered programs."
+        description="Give your time, partner with us or donate, and help us reach more girls."
         backgroundImage={images.gallery.volunteerActivities}
         breadcrumbs={[
           { label: "Home", href: "/" },
@@ -97,7 +97,7 @@ export default function GetInvolvedPage() {
           <SectionHeading
             eyebrow="Ways to Participate"
             title="Choose How You'd Like to Help"
-            description="Whether you have an hour a week or resources to share, there's a meaningful way to join our mission."
+            description="You can help with an hour a week, or with money and supplies."
             align="center"
             className="mb-12"
           />
@@ -137,7 +137,7 @@ export default function GetInvolvedPage() {
         <Container>
           <SectionHeading
             eyebrow="Sponsorship Opportunities"
-            title="Make a Targeted Impact"
+            title="Choose What You Sponsor"
             description="Sponsor a girl, fund an outreach event, or explore corporate partnership options."
             align="center"
             className="mb-12"

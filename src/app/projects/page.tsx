@@ -7,7 +7,7 @@ import { ProjectsFilter } from "./ProjectsFilter";
 export const metadata: Metadata = {
   title: "Projects & Campaigns",
   description:
-    "Explore active, upcoming, and completed projects from Dr. Wynette's Foundation — including the flagship 1000 Girl Project.",
+    "Explore active, upcoming, and completed projects from Dr. Wynette's Foundation, including the 1000 Girl Project.",
 };
 
 export const dynamic = "force-dynamic";
@@ -19,7 +19,7 @@ export default async function ProjectsPage() {
     <>
       <PageHero
         title="Projects & Campaigns"
-        description="From our flagship 1000 Girl Project to community pad drives and mentorship circles — see how we're making an impact."
+        description="The 1000 Girl Project, community pad drives, mentorship circles and more."
         backgroundImage={images.projects.thousandGirl}
         breadcrumbs={[
           { label: "Home", href: "/" },
@@ -30,8 +30,8 @@ export default async function ProjectsPage() {
       <section className="py-16 sm:py-20">
         <Container>
           <SectionHeading
-            title="Our Work in Action"
-            description="Filter by status to explore active campaigns, upcoming initiatives, and completed projects."
+            title="All Our Projects"
+            description="Filter by status to see active, upcoming and completed projects."
             className="mb-10"
           />
           <ProjectsFilter projects={projects} />

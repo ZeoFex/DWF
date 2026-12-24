@@ -19,7 +19,7 @@ import {
 export const metadata: Metadata = {
   title: "Our Impact",
   description:
-    "See the impact of Dr. Wynette's Foundation — statistics, success stories, community reach, and annual reports across Ghana.",
+    "Statistics, success stories, locations and annual reports from Dr. Wynette's Foundation in Ghana.",
 };
 
 export default function ImpactPage() {
@@ -30,7 +30,7 @@ export default function ImpactPage() {
     <>
       <PageHero
         title="Our Impact"
-        description="Measuring change through girls reached, schools partnered, and communities transformed — one program at a time."
+        description="The girls we reach, the schools we work with and the results of our programs."
         backgroundImage={images.hero.impact}
         breadcrumbs={[
           { label: "Home", href: "/" },
@@ -43,7 +43,7 @@ export default function ImpactPage() {
         <Container>
           <SectionHeading
             title="Impact at a Glance"
-            description="Our work spans menstrual health, mental wellness, and career development — reaching girls across Greater Accra and the Eastern Region."
+            description="We work on menstrual health, mental wellness and career development in Greater Accra and the Eastern Region."
             className="mb-12"
           />
           <ul className="grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
@@ -64,7 +64,7 @@ export default function ImpactPage() {
         <Container>
           <SectionHeading
             title="Impact by Program"
-            description="How our resources and reach are distributed across our three program pillars."
+            description="How our resources are shared across our three programs."
             align="center"
             className="mb-12"
           />
@@ -181,7 +181,7 @@ export default function ImpactPage() {
                 ))}
               </ul>
               <p className="mt-4 text-xs text-[#1E1E1E]/50">
-                Location data is illustrative for website development.
+                Location figures are samples.
               </p>
             </div>
           </div>
@@ -193,7 +193,7 @@ export default function ImpactPage() {
         <Container>
           <SectionHeading
             title="Success Stories"
-            description="Real change happens one girl at a time. These illustrative stories represent the transformations we witness in our programs."
+            description="These are sample stories that show the kind of change our programs work towards."
             align="center"
             className="mb-12"
           />
@@ -231,7 +231,7 @@ export default function ImpactPage() {
         <Container>
           <SectionHeading
             title="Before & After"
-            description="Illustrative comparisons showing the change our programs aim to create."
+            description="Sample comparisons that show the change our programs aim for."
             align="center"
             className="mb-12"
           />
@@ -308,7 +308,7 @@ export default function ImpactPage() {
           <Container>
             <SectionHeading
               title="Events & Highlights"
-              description="Video highlights and event moments from our community engagement."
+              description="Videos and photos from our events."
               className="mb-10"
             />
             <div className="grid gap-8 md:grid-cols-2">
@@ -360,7 +360,7 @@ export default function ImpactPage() {
         <Container>
           <SectionHeading
             title="Annual Reports"
-            description="Download our impact reports to learn about program outcomes, financial stewardship, and future goals."
+            description="Download our impact reports to read about program results, finances and future goals."
             align="center"
             className="mb-12"
           />
@@ -395,8 +395,8 @@ export default function ImpactPage() {
             ))}
           </ul>
           <p className="mx-auto mt-6 max-w-xl text-center text-xs text-[#1E1E1E]/50">
-            Reports are illustrative placeholders. Verified reports will be
-            published following audit.
+            These reports are placeholders. Verified reports will be published
+            after an audit.
           </p>
         </Container>
       </section>
@@ -406,7 +406,7 @@ export default function ImpactPage() {
         <Container>
           <SectionHeading
             title="How Donations Are Used"
-            description="We prioritize direct program delivery while maintaining transparent, efficient operations."
+            description="Program delivery comes first."
             align="center"
             className="mb-12"
           />

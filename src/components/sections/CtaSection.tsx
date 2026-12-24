@@ -9,8 +9,8 @@ interface CtaSectionProps {
 }
 
 export function CtaSection({
-  title = "Join Us in Empowering Girls",
-  description = "Your support helps us deliver health education, mentorship, and opportunity to girls across Ghana. Donate, volunteer, or partner with us today.",
+  title = "Help a Girl in Ghana",
+  description = "Your support pays for health education, mentorship and career guidance for girls across Ghana. Donate, volunteer, or partner with us today.",
   className,
 }: CtaSectionProps) {
   return (

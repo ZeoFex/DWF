@@ -9,8 +9,8 @@ interface NewsletterSectionProps {
 }
 
 export function NewsletterSection({
-  title = "Stay in the Loop",
-  description = "Subscribe for program updates, event invitations, and impact stories delivered to your inbox.",
+  title = "Get Our Newsletter",
+  description = "Program updates, event invitations and stories by email.",
   className,
 }: NewsletterSectionProps) {
   return (

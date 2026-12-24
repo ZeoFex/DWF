@@ -13,7 +13,7 @@ import { PAYMENT_DISCLAIMER } from "@/lib/payments";
 export const metadata: Metadata = {
   title: "Donate",
   description:
-    "Support Dr. Wynette's Foundation — donate to fund dignity kits, wellness programs, mentorship, and career development for girls in Ghana.",
+    "Donate to Dr. Wynette's Foundation to fund dignity kits, wellness programs, mentorship, and career development for girls in Ghana.",
 };
 
 interface DonatePageProps {
@@ -27,7 +27,7 @@ export default async function DonatePage({ searchParams }: DonatePageProps) {
     <>
       <PageHero
         title="Make a Donation"
-        description="Your generosity fuels dignity kits, wellness circles, mentorship matches, and career workshops for girls across Ghana."
+        description="Your donation pays for dignity kits, wellness circles, mentorship and career workshops for girls across Ghana."
         backgroundImage={images.projects.thousandGirl}
         breadcrumbs={[
           { label: "Home", href: "/" },
@@ -41,7 +41,7 @@ export default async function DonatePage({ searchParams }: DonatePageProps) {
             <div className="lg:col-span-3">
               <SectionHeading
                 title="Donate Today"
-                description="Choose an amount, select a project to support, and complete your donation. Every contribution makes a difference."
+                description="Choose an amount, select a project to support, and complete your donation."
                 className="mb-8"
               />
               <DonationForm defaultProjectSlug={defaultProjectSlug} />
@@ -71,7 +71,7 @@ export default async function DonatePage({ searchParams }: DonatePageProps) {
                   ))}
                 </ul>
                 <p className="mt-4 text-xs text-[#1E1E1E]/50">
-                  Allocation percentages are illustrative for website development.
+                  These percentages are sample figures.
                 </p>
               </div>
 

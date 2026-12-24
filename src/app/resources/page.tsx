@@ -6,7 +6,7 @@ import { ResourcesExplorer } from "./ResourcesExplorer";
 export const metadata: Metadata = {
   title: "Resources",
   description:
-    "Browse educational resources from Dr. Wynette's Foundation — guides, articles, videos, and FAQs on menstrual health, mental wellness, and career development.",
+    "Browse educational resources from Dr. Wynette's Foundation: guides, articles, videos, and FAQs on menstrual health, mental wellness, and career development.",
 };
 
 export default function ResourcesPage() {
@@ -31,8 +31,8 @@ export default function ResourcesPage() {
           />
           <ResourcesExplorer resources={resources} />
           <p className="mt-10 text-center text-xs text-[#1E1E1E]/50">
-            Resources are illustrative placeholders for website development.
-            Verified materials will be published before launch.
+            These resources are placeholders. We will publish checked materials
+            here.
           </p>
         </Container>
       </section>

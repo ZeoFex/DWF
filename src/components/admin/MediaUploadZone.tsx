@@ -106,7 +106,7 @@ export function MediaUploadZone() {
           {loading ? "Uploading…" : "Click or drop an image"}
         </p>
         <p className="text-xs text-[#1E1E1E]/45">
-          JPEG, PNG, WebP, GIF, or video — max 5MB images / 50MB video
+          JPEG, PNG, WebP, GIF, or video, max 5MB images / 50MB video
         </p>
       </div>
       {error ? <p className="text-center text-sm text-red-600">{error}</p> : null}

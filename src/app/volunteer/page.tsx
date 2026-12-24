@@ -12,15 +12,15 @@ import { images } from "@/content";
 export const metadata: Metadata = {
   title: "Volunteer",
   description:
-    "Apply to volunteer with Dr. Wynette's Foundation — support menstrual health workshops, mentorship, kit assembly, and community outreach in Ghana.",
+    "Apply to volunteer with Dr. Wynette's Foundation. Help with menstrual health workshops, mentorship, kit assembly, and community outreach in Ghana.",
 };
 
 const volunteerHighlights = [
   {
     icon: HandHeart,
-    title: "Meaningful Work",
+    title: "Useful Work",
     description:
-      "Support workshops, mentorship sessions, and community events that directly impact girls' lives.",
+      "Help at workshops, mentorship sessions and community events for girls.",
   },
   {
     icon: Clock,
@@ -32,7 +32,7 @@ const volunteerHighlights = [
     icon: Users,
     title: "Supportive Community",
     description:
-      "Join a team of passionate volunteers with orientation, training, and ongoing support.",
+      "You get orientation, training and ongoing support.",
   },
 ];
 
@@ -41,7 +41,7 @@ export default function VolunteerPage() {
     <>
       <PageHero
         title="Become a Volunteer"
-        description="Share your time, skills, and compassion to help girls across Ghana thrive."
+        description="Give your time and skills to help girls across Ghana."
         backgroundImage={images.gallery.volunteerActivities}
         breadcrumbs={[
           { label: "Home", href: "/" },
@@ -56,7 +56,7 @@ export default function VolunteerPage() {
             <div className="lg:col-span-2">
               <SectionHeading
                 title="Why Volunteer With Us?"
-                description="Volunteers are the heart of our foundation. Whether you facilitate workshops, assemble dignity kits, or mentor a girl, your contribution creates lasting change."
+                description="Our volunteers run workshops, assemble dignity kits and mentor girls."
               />
               <ul className="mt-8 space-y-6">
                 {volunteerHighlights.map((item) => {
@@ -98,7 +98,7 @@ export default function VolunteerPage() {
 
       <CtaSection
         title="Can't Volunteer Right Now?"
-        description="You can still make a difference through a donation or partnership. Every form of support helps us reach more girls."
+        description="You can also help by donating or partnering with us."
       />
     </>
   );

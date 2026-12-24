@@ -11,7 +11,7 @@ const siteUrl = getSiteUrl();
 export const metadata: Metadata = {
   title: "Blog & News",
   description:
-    "Read stories, program updates, impact highlights, and news from Dr. Wynette's Foundation — empowering girls through health, wellness, and opportunity in Ghana.",
+    "Read stories, program updates, impact highlights, and news from Dr. Wynette's Foundation in Ghana.",
   openGraph: {
     title: "Blog & News | Dr. Wynette's Foundation",
     description:
@@ -49,7 +49,7 @@ export default async function BlogPage() {
     <>
       <PageHero
         title="Blog & News"
-        description="Stories from the field, program updates, and insights on girls' health, wellness, and opportunity in Ghana."
+        description="Stories, program updates and articles on girls' health, wellness and careers in Ghana."
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "Blog" }]}
         backgroundImage={images.blog.default}
       />

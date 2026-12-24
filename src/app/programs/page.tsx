@@ -11,7 +11,7 @@ import { images, programs } from "@/content";
 export const metadata: Metadata = {
   title: "Programs",
   description:
-    "Explore Dr. Wynette's Foundation programs in menstrual health, mental wellness, and career development — empowering girls across Ghana.",
+    "Dr. Wynette's Foundation programs in menstrual health, mental wellness and career development for girls across Ghana.",
 };
 
 export default function ProgramsPage() {
@@ -19,7 +19,7 @@ export default function ProgramsPage() {
     <>
       <PageHero
         title="Our Programs"
-        description="Three integrated pillars addressing the whole person — physical health, emotional wellbeing, and career opportunity."
+        description="Three programs covering physical health, emotional wellbeing and careers."
         backgroundImage={images.hero.programs}
         breadcrumbs={[
           { label: "Home", href: "/" },
@@ -30,8 +30,8 @@ export default function ProgramsPage() {
       <section className="py-16 sm:py-20">
         <Container>
           <SectionHeading
-            title="Holistic Support for Every Girl"
-            description="Each program is designed to stand alone while connecting to our broader mission. Together, they create pathways from health education to confident leadership."
+            title="What We Offer"
+            description="Each program can stand alone, and they also work together."
             className="mb-12"
           />
           <ul className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
@@ -46,7 +46,7 @@ export default function ProgramsPage() {
 
       <CtaSection
         title="Support Our Programs"
-        description="Your contribution directly funds dignity kits, wellness circles, mentorship matches, and skills workshops for girls who need them most."
+        description="Your donation pays for dignity kits, wellness circles, mentorship and skills workshops for girls."
       />
     </>
   );

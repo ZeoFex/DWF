@@ -129,7 +129,7 @@ export default async function ProjectDetailPage({
                   <dd className="mt-1 text-[#1E1E1E]">
                     {formatDate(project.timeline.start)}
                     {project.timeline.end &&
-                      ` — ${formatDate(project.timeline.end)}`}
+                      ` to ${formatDate(project.timeline.end)}`}
                   </dd>
                 </div>
                 {project.girlsSupported != null && (
@@ -138,7 +138,7 @@ export default async function ProjectDetailPage({
                       Girls Supported
                     </dt>
                     <dd className="mt-1 text-[#1E1E1E]">
-                      {project.girlsSupported.toLocaleString()} (illustrative)
+                      {project.girlsSupported.toLocaleString()} (sample figure)
                     </dd>
                   </div>
                 )}
@@ -281,7 +281,7 @@ export default async function ProjectDetailPage({
           <Container>
             <SectionHeading
               title="Project Sponsors"
-              description="Organizations supporting this initiative. (Placeholder logos for development.)"
+              description="Organizations supporting this initiative. (Placeholder logos.)"
               align="center"
               className="mb-10"
             />
@@ -350,7 +350,7 @@ export default async function ProjectDetailPage({
 
       <CtaSection
         title={`Support ${project.title}`}
-        description="Your donation or partnership helps us reach more girls with comprehensive health, wellness, and mentorship support."
+        description="Your donation or partnership helps us reach more girls with health, wellness and mentorship support."
       />
     </>
   );

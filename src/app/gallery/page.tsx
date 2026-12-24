@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Photo Gallery | Dr. Wynette's Foundation",
     description:
-      "Explore moments from our programs — community outreach, school visits, workshops, and volunteer activities.",
+      "Photos from our programs: community outreach, school visits, workshops, and volunteer activities.",
     url: `${siteUrl}/gallery`,
     images: [{ url: images.gallery.communityOutreach, width: 1200, height: 630 }],
   },
@@ -30,7 +30,7 @@ export default function GalleryPage() {
     <>
       <PageHero
         title="Photo Gallery"
-        description="Moments from the field — outreach days, school visits, workshops, and celebrations with the girls and communities we serve."
+        description="Photos from outreach days, school visits, workshops and celebrations."
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "Gallery" }]}
         backgroundImage={images.gallery.communityOutreach}
       />
@@ -38,7 +38,7 @@ export default function GalleryPage() {
         <Container>
           <SectionHeading
             title="Program Moments"
-            description={`Filter by album to explore ${galleryAlbums.length} collections of illustrative photography. Replace with foundation-owned images before launch.`}
+            description={`Choose from ${galleryAlbums.length} albums. These are sample photos.`}
             className="mb-10"
           />
           <GalleryGrid />

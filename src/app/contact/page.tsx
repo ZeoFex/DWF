@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Contact Us | Dr. Wynette's Foundation",
     description:
-      "Reach our team in Accra, Ghana — programs, volunteering, donations, and partnership inquiries welcome.",
+      "Reach our team in Accra, Ghana, about programs, volunteering, donations and partnerships.",
     url: `${siteUrl}/contact`,
     images: [{ url: images.hero.contact, width: 1200, height: 630 }],
   },
@@ -65,7 +65,7 @@ export default function ContactPage() {
     <>
       <PageHero
         title="Contact Us"
-        description="We'd love to hear from you. Reach out about programs, volunteering, partnerships, donations, or general inquiries."
+        description="Contact us about programs, volunteering, partnerships, donations or anything else."
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "Contact" }]}
         backgroundImage={images.hero.contact}
       />
@@ -114,7 +114,7 @@ export default function ContactPage() {
                         {contact.phone}
                       </span>
                       <span className="mt-0.5 block text-xs text-[#1E1E1E]/50">
-                        Illustrative placeholder number
+                        Placeholder number
                       </span>
                     </span>
                   </a>

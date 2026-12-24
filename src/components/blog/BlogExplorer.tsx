@@ -167,7 +167,7 @@ export function BlogExplorer({ posts }: BlogExplorerProps) {
 
         <SectionHeading
           title="Latest Articles"
-          description="Stories, updates, and insights from Dr. Wynette's Foundation programs and community."
+          description="Stories and updates from Dr. Wynette's Foundation."
           className="mt-12"
         />
 

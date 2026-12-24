@@ -13,7 +13,7 @@ interface PartnersSectionProps {
 
 export function PartnersSection({
   title = "Our Partners & Supporters",
-  description = "Together with schools, community organizations, and corporate partners, we reach more girls with dignity-centered programs.",
+  description = "Schools, community organizations and companies help us reach more girls.",
   className,
   showDisclaimer = true,
 }: PartnersSectionProps) {

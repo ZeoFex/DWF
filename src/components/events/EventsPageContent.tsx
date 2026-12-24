@@ -174,7 +174,7 @@ export function EventsPageContent({ upcoming, past }: EventsPageContentProps) {
         <Container>
           <SectionHeading
             title="Past Events"
-            description="Browse highlights from previous foundation gatherings. Event schedules shown are illustrative until confirmed."
+            description="Past foundation events. The events shown are samples until we confirm them."
           />
 
           {filteredPast.length === 0 ? (
@@ -200,8 +200,8 @@ export function EventsPageContent({ upcoming, past }: EventsPageContentProps) {
                           Event Gallery
                         </h3>
                         <p className="mt-1 text-sm text-[#1E1E1E]/70">
-                          Photos from {event.title}. Browse our full gallery
-                          for more moments from the field.
+                          Photos from {event.title}. See more photos in our full
+                          gallery.
                         </p>
                         <ul className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3">
                           {event.galleryImageUrls.slice(0, 3).map((url) => (
