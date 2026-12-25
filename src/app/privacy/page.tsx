@@ -3,7 +3,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { PageHero } from "@/components/ui/PageHero";
 import { Container } from "@/components/ui/Container";
-import { siteConfig } from "@/content";
+import { getPublicSite } from "@/lib/public-content";
 import { getSiteUrl } from "@/lib/site-url";
 
 const siteUrl = getSiteUrl();
@@ -45,8 +45,10 @@ function PolicySection({
   );
 }
 
-export default function PrivacyPage() {
-  const { contact } = siteConfig;
+export default async function PrivacyPage() {
+  const site = await getPublicSite();
+
+  const { contact } = site;
 
   return (
     <>
@@ -297,7 +299,7 @@ export default function PrivacyPage() {
                   complaints, contact:
                 </p>
                 <address className="not-italic">
-                  <strong>{siteConfig.name}</strong>
+                  <strong>{site.name}</strong>
                   <br />
                   {contact.address.line1}
                   <br />

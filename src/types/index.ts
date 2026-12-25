@@ -61,7 +61,7 @@ export interface StatItem {
   prefix?: string;
   note?: string;
   /** Marks illustrative/placeholder data — not verified facts. */
-  isIllustrative: true;
+  isIllustrative: boolean;
 }
 
 export interface Testimonial {
@@ -70,10 +70,10 @@ export interface Testimonial {
   author: string;
   role: string;
   organization?: string;
-  programSlug?: ProgramSlug;
+  programSlug?: string;
   imageUrl?: string;
   /** Marks illustrative/placeholder content. */
-  isIllustrative: true;
+  isIllustrative: boolean;
 }
 
 export interface ProgramResource {
@@ -86,7 +86,7 @@ export interface ProgramResource {
 export interface ProgramStat {
   label: string;
   value: string;
-  isIllustrative: true;
+  isIllustrative: boolean;
 }
 
 export type ProgramSlug =
@@ -95,7 +95,7 @@ export type ProgramSlug =
   | "career-development";
 
 export interface Program {
-  slug: ProgramSlug;
+  slug: string;
   title: string;
   shortDescription: string;
   intro: string;
@@ -111,7 +111,7 @@ export interface Program {
   heroImageUrl: string;
   icon: "heart" | "brain" | "briefcase";
   /** Marks illustrative/placeholder content. */
-  isIllustrative: true;
+  isIllustrative: boolean;
 }
 
 export type ProjectStatus = "active" | "upcoming" | "completed";
@@ -175,9 +175,11 @@ export interface SuccessStory {
   id: string;
   title: string;
   summary: string;
+  quote?: string;
+  href?: string;
   programSlug?: ProgramSlug;
   imageUrl: string;
-  isIllustrative: true;
+  isIllustrative: boolean;
 }
 
 export interface BeforeAfterStory {
@@ -234,7 +236,7 @@ export interface Partner {
   website?: string;
   description: string;
   /** Marks placeholder partner — not an actual affiliation. */
-  isPlaceholder: true;
+  isPlaceholder: boolean;
 }
 
 export type EventCategory =
@@ -259,7 +261,7 @@ export interface Event {
   galleryImageUrls?: string[];
   isPast: boolean;
   /** Marks illustrative/placeholder event data. */
-  isIllustrative: true;
+  isIllustrative: boolean;
 }
 
 export type ResourceType =
@@ -286,7 +288,7 @@ export interface Resource {
   imageUrl?: string;
   publishedAt: string;
   /** Marks illustrative/placeholder resource. */
-  isIllustrative: true;
+  isIllustrative: boolean;
 }
 
 export interface GalleryImage {

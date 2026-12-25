@@ -4,12 +4,12 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import { useCallback, useEffect, useRef } from "react";
-import { navigation } from "@/content";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/Button";
 import type { NavItem } from "@/types";
 
 interface MobileMenuProps {
+  navigation: NavItem[];
   isOpen: boolean;
   onOpen: () => void;
   onClose: () => void;
@@ -62,7 +62,12 @@ function MobileNavItem({
   );
 }
 
-export function MobileMenu({ isOpen, onOpen, onClose }: MobileMenuProps) {
+export function MobileMenu({
+  navigation,
+  isOpen,
+  onOpen,
+  onClose,
+}: MobileMenuProps) {
   const panelRef = useRef<HTMLDivElement>(null);
   const triggerRef = useRef<HTMLButtonElement>(null);
 

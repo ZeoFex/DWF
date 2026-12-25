@@ -4,7 +4,6 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ChevronDown, Search } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { navigation } from "@/content";
 import { cn } from "@/lib/utils";
 import { BrandLogo } from "@/components/layout/BrandLogo";
 import { Button } from "@/components/ui/Button";
@@ -100,7 +99,7 @@ function NavLink({ item }: { item: NavItem }) {
   );
 }
 
-export function Header() {
+export function Header({ navigation }: { navigation: NavItem[] }) {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
@@ -161,6 +160,7 @@ export function Header() {
               </Button>
 
               <MobileMenu
+                navigation={navigation}
                 isOpen={mobileOpen}
                 onOpen={() => setMobileOpen(true)}
                 onClose={closeMobile}

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import { Download, MapPin, Play, Video } from "lucide-react";
 import {
   Button,
@@ -9,12 +10,13 @@ import {
   PageHero,
   SectionHeading,
 } from "@/components";
+import { images, impactData, IMPACT_DATA_DISCLAIMER } from "@/content";
 import {
-  galleryAlbums,
-  images,
-  impactData,
-  IMPACT_DATA_DISCLAIMER,
-} from "@/content";
+  getPublicGalleryAlbums,
+  getPublicStatistics,
+  getPublicSuccessStories,
+  getStatisticsDisclaimer,
+} from "@/lib/public-content";
 
 export const metadata: Metadata = {
   title: "Our Impact",
@@ -22,7 +24,17 @@ export const metadata: Metadata = {
     "Statistics, success stories, locations and annual reports from Dr. Wynette's Foundation in Ghana.",
 };
 
-export default function ImpactPage() {
+export default async function ImpactPage() {
+  const [statistics, successStories, { albums: galleryAlbums }] =
+    await Promise.all([
+      getPublicStatistics(),
+      getPublicSuccessStories(),
+      getPublicGalleryAlbums(),
+    ]);
+  const disclaimer = getStatisticsDisclaimer(
+    statistics,
+    IMPACT_DATA_DISCLAIMER,
+  );
   const workshopAlbum = galleryAlbums.find((a) => a.slug === "workshops");
   const eventsAlbum = galleryAlbums.find((a) => a.slug === "events");
 
@@ -32,10 +44,7 @@ export default function ImpactPage() {
         title="Our Impact"
         description="The girls we reach, the schools we work with and the results of our programs."
         backgroundImage={images.hero.impact}
-        breadcrumbs={[
-          { label: "Home", href: "/" },
-          { label: "Impact" },
-        ]}
+        breadcrumbs={[{ label: "Home", href: "/" }, { label: "Impact" }]}
       />
 
       {/* Overview */}
@@ -47,15 +56,17 @@ export default function ImpactPage() {
             className="mb-12"
           />
           <ul className="grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
-            {impactData.statistics.map((stat) => (
+            {statistics.map((stat) => (
               <li key={stat.label}>
                 <ImpactCounter stat={stat} />
               </li>
             ))}
           </ul>
-          <p className="mx-auto mt-10 max-w-2xl text-center text-xs text-[#1E1E1E]/50">
-            {IMPACT_DATA_DISCLAIMER}
-          </p>
+          {disclaimer && (
+            <p className="mx-auto mt-10 max-w-2xl text-center text-xs text-[#1E1E1E]/50">
+              {disclaimer}
+            </p>
+          )}
         </Container>
       </section>
 
@@ -64,7 +75,7 @@ export default function ImpactPage() {
         <Container>
           <SectionHeading
             title="Impact by Program"
-            description="How our resources are shared across our three programs."
+            description="How our resources are shared across our programs. These percentages are samples."
             align="center"
             className="mb-12"
           />
@@ -123,10 +134,34 @@ export default function ImpactPage() {
                   className="h-full w-full"
                   preserveAspectRatio="xMidYMid slice"
                 >
-                  <circle cx="180" cy="140" r="80" fill="#46A0DC" opacity="0.15" />
-                  <circle cx="220" cy="120" r="50" fill="#782882" opacity="0.2" />
-                  <circle cx="160" cy="180" r="40" fill="#F0A070" opacity="0.15" />
-                  <circle cx="240" cy="160" r="30" fill="#E85A28" opacity="0.1" />
+                  <circle
+                    cx="180"
+                    cy="140"
+                    r="80"
+                    fill="#46A0DC"
+                    opacity="0.15"
+                  />
+                  <circle
+                    cx="220"
+                    cy="120"
+                    r="50"
+                    fill="#782882"
+                    opacity="0.2"
+                  />
+                  <circle
+                    cx="160"
+                    cy="180"
+                    r="40"
+                    fill="#F0A070"
+                    opacity="0.15"
+                  />
+                  <circle
+                    cx="240"
+                    cy="160"
+                    r="30"
+                    fill="#E85A28"
+                    opacity="0.1"
+                  />
                 </svg>
               </div>
               <div className="relative text-center">
@@ -193,12 +228,16 @@ export default function ImpactPage() {
         <Container>
           <SectionHeading
             title="Success Stories"
-            description="These are sample stories that show the kind of change our programs work towards."
+            description={
+              successStories.some((story) => story.isIllustrative)
+                ? "These are sample stories that show the kind of change our programs work towards."
+                : "Girls and schools we have worked with."
+            }
             align="center"
             className="mb-12"
           />
           <ul className="grid gap-8 md:grid-cols-2">
-            {impactData.successStories.map((story) => (
+            {successStories.map((story) => (
               <li
                 key={story.id}
                 className="overflow-hidden rounded-2xl bg-white shadow-sm"
@@ -219,6 +258,19 @@ export default function ImpactPage() {
                   <p className="mt-3 text-sm leading-relaxed text-[#1E1E1E]/75">
                     {story.summary}
                   </p>
+                  {story.quote && (
+                    <blockquote className="mt-4 border-l-2 border-[#46A0DC]/40 pl-4 text-sm italic text-[#1E1E1E]/75">
+                      &ldquo;{story.quote}&rdquo;
+                    </blockquote>
+                  )}
+                  {story.href && (
+                    <Link
+                      href={story.href}
+                      className="mt-4 inline-block text-sm font-semibold text-[#46A0DC] hover:text-[#2E86C1]"
+                    >
+                      Read more
+                    </Link>
+                  )}
                 </div>
               </li>
             ))}
@@ -406,7 +458,7 @@ export default function ImpactPage() {
         <Container>
           <SectionHeading
             title="How Donations Are Used"
-            description="Program delivery comes first."
+            description="Program delivery comes first. These percentages are samples."
             align="center"
             className="mb-12"
           />

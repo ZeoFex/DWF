@@ -15,8 +15,8 @@ import { ContactForm } from "@/components/forms/ContactForm";
 import { PageHero } from "@/components/ui/PageHero";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { siteConfig } from "@/content";
 import { images } from "@/content/images";
+import { getPublicSite } from "@/lib/public-content";
 import { getSiteUrl } from "@/lib/site-url";
 import { cn } from "@/lib/utils";
 import type { SocialPlatform } from "@/types";
@@ -48,8 +48,8 @@ export const metadata: Metadata = {
   },
 };
 
-export default function ContactPage() {
-  const { contact, social } = siteConfig;
+export default async function ContactPage() {
+  const { contact, social } = await getPublicSite();
   const mapsEmbedUrl = process.env.NEXT_PUBLIC_GOOGLE_MAPS_EMBED_URL;
 
   const fullAddress = [

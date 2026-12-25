@@ -3,40 +3,41 @@
 import Link from "next/link";
 import { X } from "lucide-react";
 import { useEffect, useState } from "react";
-import { siteConfig } from "@/content";
 import { cn } from "@/lib/utils";
+import type { SiteConfig } from "@/types";
 
 const STORAGE_KEY = "dwf-announcement-dismissed";
 
-export function AnnouncementBar() {
+export function AnnouncementBar({
+  announcement: announcementBar,
+}: {
+  announcement: SiteConfig["announcementBar"];
+}) {
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
-    const { announcementBar } = siteConfig;
     if (!announcementBar.text) return;
 
     try {
       const dismissed = sessionStorage.getItem(STORAGE_KEY);
-      if (!dismissed || !announcementBar.dismissible) {
+      if (dismissed !== announcementBar.text || !announcementBar.dismissible) {
         setVisible(true);
       }
     } catch {
       setVisible(true);
     }
-  }, []);
+  }, [announcementBar.text, announcementBar.dismissible]);
 
   const handleDismiss = () => {
     setVisible(false);
     try {
-      sessionStorage.setItem(STORAGE_KEY, "true");
+      sessionStorage.setItem(STORAGE_KEY, announcementBar.text);
     } catch {
       /* sessionStorage unavailable */
     }
   };
 
-  if (!visible) return null;
-
-  const { announcementBar } = siteConfig;
+  if (!visible || !announcementBar.text) return null;
 
   return (
     <div

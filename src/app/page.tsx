@@ -15,14 +15,17 @@ import {
   SectionHeading,
   TestimonialsSection,
 } from "@/components";
-import {
-  images,
-  impactData,
-  IMPACT_DATA_DISCLAIMER,
-  programs,
-  siteConfig,
-} from "@/content";
+import { IMPACT_DATA_DISCLAIMER } from "@/content";
 import { getPublicLatestPosts } from "@/lib/public-blog";
+import {
+  getPublicPartners,
+  getPublicPrograms,
+  getPublicSite,
+  getPublicStatistics,
+  getPublicSuccessStories,
+  getPublicTestimonials,
+  getStatisticsDisclaimer,
+} from "@/lib/public-content";
 import { getPublicFeaturedProject } from "@/lib/public-projects";
 
 export const metadata: Metadata = {
@@ -34,16 +37,38 @@ export const metadata: Metadata = {
 export const dynamic = "force-dynamic";
 
 export default async function HomePage() {
-  const featuredProject = await getPublicFeaturedProject();
-  const latestPosts = await getPublicLatestPosts(3);
-  const featuredStory = impactData.successStories[0];
+  const [
+    site,
+    programs,
+    statistics,
+    successStories,
+    testimonials,
+    partners,
+    featuredProject,
+    latestPosts,
+  ] = await Promise.all([
+    getPublicSite(),
+    getPublicPrograms(),
+    getPublicStatistics(),
+    getPublicSuccessStories(),
+    getPublicTestimonials(6),
+    getPublicPartners(),
+    getPublicFeaturedProject(),
+    getPublicLatestPosts(3),
+  ]);
+  const featuredStory = successStories[0];
+  const mainStat = statistics[0];
+  const statisticsDisclaimer = getStatisticsDisclaimer(
+    statistics,
+    IMPACT_DATA_DISCLAIMER,
+  );
 
   return (
     <>
       {/* Hero */}
       <section className="relative flex min-h-[85vh] items-center overflow-hidden">
         <Image
-          src={images.hero.home}
+          src={site.hero.imageUrl}
           alt=""
           fill
           priority
@@ -57,11 +82,10 @@ export default async function HomePage() {
         <Container className="relative py-20 sm:py-28 lg:py-32">
           <div className="max-w-3xl">
             <h1 className="font-serif text-4xl font-bold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
-              Empowering Communities Through Health Education, Menstrual Dignity
-              and Youth Development.
+              {site.hero.headline}
             </h1>
             <p className="mt-6 text-lg leading-relaxed text-white/90 sm:text-xl">
-              {siteConfig.description}
+              {site.hero.supporting}
             </p>
             <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:flex-wrap">
               <Button href="/donate" variant="coral" size="lg">
@@ -85,9 +109,11 @@ export default async function HomePage() {
               </Button>
             </div>
             <p className="mt-8 text-sm font-medium text-white/80">
-              Working with schools, volunteers and community partners across Ghana
-              · {impactData.statistics[0].value.toLocaleString()}
-              {impactData.statistics[0].suffix} girls reached (sample figure)
+              Working with schools, volunteers and community partners across
+              Ghana · {mainStat.label}: {mainStat.prefix}
+              {mainStat.value.toLocaleString()}
+              {mainStat.suffix}
+              {mainStat.isIllustrative && " (sample figure)"}
             </p>
           </div>
         </Container>
@@ -99,7 +125,7 @@ export default async function HomePage() {
           <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
             <div className="relative aspect-[4/3] overflow-hidden rounded-2xl">
               <Image
-                src={images.hero.about}
+                src={site.about.imageUrl}
                 alt="Foundation team engaging with students in a classroom"
                 fill
                 className="object-cover"
@@ -110,7 +136,7 @@ export default async function HomePage() {
               <SectionHeading
                 eyebrow="About Us"
                 title="Who We Are"
-                description="Dr. Wynette's Foundation gives girls health education, emotional support and career guidance, and treats every girl with dignity."
+                description={site.about.preview}
               />
               <p className="mt-4 text-[#1E1E1E]/75 leading-relaxed">
                 Our work includes dignity kit distributions, mentorship circles
@@ -130,7 +156,7 @@ export default async function HomePage() {
         <Container>
           <SectionHeading
             eyebrow="Our Programs"
-            title="Our Three Programs"
+            title="What We Do"
             description="Menstrual health, mental wellness and career development."
             align="center"
             className="mb-12"
@@ -156,15 +182,17 @@ export default async function HomePage() {
             className="mb-12"
           />
           <ul className="grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
-            {impactData.statistics.map((stat) => (
+            {statistics.map((stat) => (
               <li key={stat.label}>
                 <ImpactCounter stat={stat} />
               </li>
             ))}
           </ul>
-          <p className="mx-auto mt-10 max-w-2xl text-center text-xs text-[#1E1E1E]/50">
-            {IMPACT_DATA_DISCLAIMER}
-          </p>
+          {statisticsDisclaimer && (
+            <p className="mx-auto mt-10 max-w-2xl text-center text-xs text-[#1E1E1E]/50">
+              {statisticsDisclaimer}
+            </p>
+          )}
         </Container>
       </section>
 
@@ -248,19 +276,25 @@ export default async function HomePage() {
                 title={featuredStory.title}
                 description={featuredStory.summary}
               />
-              <blockquote className="mt-6 rounded-2xl bg-[#F5FAFE] p-6">
-                <Quote
-                  className="h-8 w-8 text-[#46A0DC]/30"
-                  aria-hidden="true"
-                />
-                <p className="mt-3 text-base italic leading-relaxed text-[#1E1E1E]/80">
-                  &ldquo;Before the program, I used to stay home every month. Now
-                  I know how to manage and I don&apos;t feel ashamed anymore.&rdquo;
-                </p>
-                <footer className="mt-4 text-sm text-[#1E1E1E]/60">
-                  Ama K., Student · Partner School, Accra (sample quote)
-                </footer>
-              </blockquote>
+              {(featuredStory.quote || featuredStory.isIllustrative) && (
+                <blockquote className="mt-6 rounded-2xl bg-[#F5FAFE] p-6">
+                  <Quote
+                    className="h-8 w-8 text-[#46A0DC]/30"
+                    aria-hidden="true"
+                  />
+                  <p className="mt-3 text-base italic leading-relaxed text-[#1E1E1E]/80">
+                    &ldquo;
+                    {featuredStory.quote ??
+                      "Before the program, I used to stay home every month. Now I know how to manage and I don't feel ashamed anymore."}
+                    &rdquo;
+                  </p>
+                  {featuredStory.isIllustrative && (
+                    <footer className="mt-4 text-sm text-[#1E1E1E]/60">
+                      Ama K., Student · Partner School, Accra (sample quote)
+                    </footer>
+                  )}
+                </blockquote>
+              )}
               <Link
                 href="/impact"
                 className="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-[#46A0DC] hover:text-[#2E86C1] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#46A0DC] focus-visible:ring-offset-2 rounded"
@@ -273,8 +307,8 @@ export default async function HomePage() {
         </Container>
       </section>
 
-      <TestimonialsSection />
-      <PartnersSection />
+      <TestimonialsSection testimonials={testimonials} />
+      <PartnersSection partners={partners} />
 
       {/* Latest News */}
       <section className="py-16 sm:py-20">

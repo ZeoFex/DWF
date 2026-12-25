@@ -17,6 +17,7 @@ import {
 } from "@/components";
 import { images, valuesData } from "@/content";
 import { getPublishedTeamMembers } from "@/lib/cms";
+import { getPublicPartners } from "@/lib/public-content";
 import type { TeamMember } from "@/types";
 
 export const dynamic = "force-dynamic";
@@ -53,7 +54,10 @@ function mapTeamMember(
 }
 
 export default async function AboutPage() {
-  const dbMembers = await getPublishedTeamMembers();
+  const [dbMembers, partners] = await Promise.all([
+    getPublishedTeamMembers(),
+    getPublicPartners(),
+  ]);
   const members = dbMembers.map(mapTeamMember);
   const founder = members.find((member) => member.isFounder);
   const team = members.filter((member) => !member.isFounder);
@@ -246,7 +250,7 @@ export default async function AboutPage() {
         </Container>
       </section>
 
-      <PartnersSection />
+      <PartnersSection partners={partners} />
       <CtaSection />
     </>
   );

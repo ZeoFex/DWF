@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Container, PageHero, SectionHeading } from "@/components";
-import { images, resources } from "@/content";
+import { images } from "@/content";
+import { getPublicResources } from "@/lib/public-content";
 import { ResourcesExplorer } from "./ResourcesExplorer";
 
 export const metadata: Metadata = {
@@ -9,7 +10,9 @@ export const metadata: Metadata = {
     "Browse educational resources from Dr. Wynette's Foundation: guides, articles, videos, and FAQs on menstrual health, mental wellness, and career development.",
 };
 
-export default function ResourcesPage() {
+export default async function ResourcesPage() {
+  const resources = await getPublicResources();
+
   return (
     <>
       <PageHero
@@ -30,10 +33,12 @@ export default function ResourcesPage() {
             className="mb-10"
           />
           <ResourcesExplorer resources={resources} />
-          <p className="mt-10 text-center text-xs text-[#1E1E1E]/50">
-            These resources are placeholders. We will publish checked materials
-            here.
-          </p>
+          {resources.some((resource) => resource.isIllustrative) && (
+            <p className="mt-10 text-center text-xs text-[#1E1E1E]/50">
+              These resources are placeholders. We will publish checked
+              materials here.
+            </p>
+          )}
         </Container>
       </section>
     </>

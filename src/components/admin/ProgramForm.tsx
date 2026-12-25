@@ -12,6 +12,7 @@ import {
   MediaDropField,
 } from "@/components/admin";
 import { joinJsonArray, parseJsonArray } from "@/lib/admin-utils";
+import { asProgramIcon, programIcons } from "@/lib/content-options";
 import type { Program } from "@/generated/prisma";
 
 type ProgramFormProps = {
@@ -109,7 +110,11 @@ export function ProgramForm({ program, isNew = !program }: ProgramFormProps) {
         </AdminField>
         <div className="grid gap-4 sm:grid-cols-2">
           <AdminField label="Icon" required>
-            <AdminInput name="icon" defaultValue={program?.icon ?? "heart"} required />
+            <AdminSelect name="icon" defaultValue={asProgramIcon(program?.icon)}>
+              {programIcons.map((option) => (
+                <option key={option.value} value={option.value}>{option.label}</option>
+              ))}
+            </AdminSelect>
           </AdminField>
           <AdminField label="Sort order">
             <AdminInput name="sortOrder" type="number" defaultValue={program?.sortOrder ?? 0} />

@@ -1,13 +1,14 @@
 import { MessageCircle } from "lucide-react";
-import { siteConfig } from "@/content";
 import { cn } from "@/lib/utils";
+import type { ContactInfo } from "@/types";
 
 interface WhatsAppButtonProps {
+  contact: ContactInfo;
   className?: string;
 }
 
-export function WhatsAppButton({ className }: WhatsAppButtonProps) {
-  const { whatsappLink, whatsapp } = siteConfig.contact;
+export function WhatsAppButton({ contact, className }: WhatsAppButtonProps) {
+  const { whatsappLink, whatsapp } = contact;
 
   return (
     <a

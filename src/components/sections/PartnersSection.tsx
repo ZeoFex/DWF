@@ -1,10 +1,12 @@
-import { partners, PARTNERS_DISCLAIMER } from "@/content";
+import { PARTNERS_DISCLAIMER } from "@/content";
 import { PartnerLogo } from "@/components/cards/PartnerLogo";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { cn } from "@/lib/utils";
+import type { Partner } from "@/types";
 
 interface PartnersSectionProps {
+  partners: Partner[];
   title?: string;
   description?: string;
   className?: string;
@@ -12,6 +14,7 @@ interface PartnersSectionProps {
 }
 
 export function PartnersSection({
+  partners,
   title = "Our Partners & Supporters",
   description = "Schools, community organizations and companies help us reach more girls.",
   className,
@@ -35,7 +38,7 @@ export function PartnersSection({
           ))}
         </ul>
 
-        {showDisclaimer && (
+        {showDisclaimer && partners.some((p) => p.isPlaceholder) && (
           <p className="mt-8 text-center text-xs text-[#1E1E1E]/50">
             {PARTNERS_DISCLAIMER}
           </p>

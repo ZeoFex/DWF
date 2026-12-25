@@ -1,6 +1,7 @@
 "use client";
 
 import { usePathname } from "next/navigation";
+import type { NavItem, SiteConfig } from "@/types";
 import {
   AnnouncementBar,
   Footer,
@@ -8,7 +9,19 @@ import {
   WhatsAppButton,
 } from "@/components";
 
-export function SiteChrome({ children }: { children: React.ReactNode }) {
+interface SiteChromeProps {
+  site: SiteConfig;
+  navigation: NavItem[];
+  programLinks: { label: string; href: string }[];
+  children: React.ReactNode;
+}
+
+export function SiteChrome({
+  site,
+  navigation,
+  programLinks,
+  children,
+}: SiteChromeProps) {
   const pathname = usePathname();
   const isAdmin = pathname?.startsWith("/admin");
 
@@ -24,13 +37,13 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
       >
         Skip to main content
       </a>
-      <AnnouncementBar />
-      <Header />
+      <AnnouncementBar announcement={site.announcementBar} />
+      <Header navigation={navigation} />
       <main id="main-content" className="flex-1">
         {children}
       </main>
-      <Footer />
-      <WhatsAppButton />
+      <Footer site={site} navigation={navigation} programLinks={programLinks} />
+      <WhatsAppButton contact={site.contact} />
     </>
   );
 }
