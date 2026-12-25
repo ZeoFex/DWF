@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
-import { blogPosts, programs, projects } from "@/content";
+import { programs, projects } from "@/content";
+import { getPublicBlogPosts } from "@/lib/public-blog";
 import { getSiteUrl } from "@/lib/site-url";
 
 const staticRoutes: { path: string; priority: number; changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"] }[] = [
@@ -21,7 +22,10 @@ const staticRoutes: { path: string; priority: number; changeFrequency: MetadataR
   { path: "/terms", priority: 0.3, changeFrequency: "yearly" },
 ];
 
-export default function sitemap(): MetadataRoute.Sitemap {
+export const dynamic = "force-dynamic";
+
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const blogPosts = await getPublicBlogPosts();
   const baseUrl = getSiteUrl();
   const now = new Date();
 

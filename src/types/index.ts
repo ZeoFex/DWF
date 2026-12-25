@@ -321,7 +321,7 @@ export interface BlogPost {
   imageUrl: string;
   featured: boolean;
   /** Marks illustrative/placeholder blog content. */
-  isIllustrative: true;
+  isIllustrative: boolean;
 }
 
 export interface CoreValue {

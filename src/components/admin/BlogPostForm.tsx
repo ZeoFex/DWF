@@ -97,7 +97,16 @@ export function BlogPostForm({ post }: BlogPostFormProps) {
         </AdminField>
         <div className="grid gap-4 sm:grid-cols-2">
           <AdminField label="Category" required>
-            <AdminInput name="category" defaultValue={post?.category ?? "News"} required />
+            <AdminSelect
+              name="category"
+              defaultValue={post?.category.trim().toLowerCase() ?? "news"}
+            >
+              <option value="news">News</option>
+              <option value="programs">Programs</option>
+              <option value="impact">Impact</option>
+              <option value="events">Events</option>
+              <option value="resources">Resources</option>
+            </AdminSelect>
           </AdminField>
           <AdminField label="Author" required>
             <AdminInput name="author" defaultValue={post?.author ?? "DWF Team"} required />
