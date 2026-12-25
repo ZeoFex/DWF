@@ -3,8 +3,8 @@ import { GalleryGrid } from "@/components/gallery/GalleryGrid";
 import { PageHero } from "@/components/ui/PageHero";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { galleryAlbums } from "@/content";
 import { images } from "@/content/images";
+import { getPublicGalleryAlbums } from "@/lib/public-content";
 import { getSiteUrl } from "@/lib/site-url";
 
 const siteUrl = getSiteUrl();
@@ -18,14 +18,18 @@ export const metadata: Metadata = {
     description:
       "Photos from our programs: community outreach, school visits, workshops, and volunteer activities.",
     url: `${siteUrl}/gallery`,
-    images: [{ url: images.gallery.communityOutreach, width: 1200, height: 630 }],
+    images: [
+      { url: images.gallery.communityOutreach, width: 1200, height: 630 },
+    ],
   },
   alternates: {
     canonical: `${siteUrl}/gallery`,
   },
 };
 
-export default function GalleryPage() {
+export default async function GalleryPage() {
+  const { albums, isSample } = await getPublicGalleryAlbums();
+
   return (
     <>
       <PageHero
@@ -38,10 +42,10 @@ export default function GalleryPage() {
         <Container>
           <SectionHeading
             title="Program Moments"
-            description={`Choose from ${galleryAlbums.length} albums. These are sample photos.`}
+            description={`Choose from ${albums.length} ${albums.length === 1 ? "album" : "albums"}.${isSample ? " These are sample photos." : ""}`}
             className="mb-10"
           />
-          <GalleryGrid />
+          <GalleryGrid albums={albums} />
         </Container>
       </section>
     </>

@@ -9,6 +9,7 @@ import {
   SectionHeading,
 } from "@/components";
 import { images } from "@/content";
+import { getPublicPartners } from "@/lib/public-content";
 
 export const metadata: Metadata = {
   title: "Partner With Us",
@@ -37,7 +38,9 @@ const partnershipTypes = [
   },
 ];
 
-export default function PartnerPage() {
+export default async function PartnerPage() {
+  const partners = await getPublicPartners();
+
   return (
     <>
       <PageHero
@@ -101,7 +104,7 @@ export default function PartnerPage() {
         </Container>
       </section>
 
-      <PartnersSection />
+      <PartnersSection partners={partners} />
       <CtaSection />
     </>
   );

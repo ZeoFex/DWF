@@ -1,5 +1,5 @@
 import { images } from "@/content/images";
-import type { Program, ProgramSlug } from "@/types";
+import type { Program } from "@/types";
 
 /** Program content — illustrative placeholder data, not verified facts. */
 export const programs: Program[] = [
@@ -229,7 +229,7 @@ export const programs: Program[] = [
 ];
 
 /** Retrieve a program by its slug. */
-export function getProgramBySlug(slug: ProgramSlug): Program | undefined {
+export function getProgramBySlug(slug: string): Program | undefined {
   return programs.find((program) => program.slug === slug);
 }
 

@@ -54,7 +54,24 @@ export function EventRegistrationForm({
 
     setStatus("loading");
     try {
-      await new Promise((resolve) => setTimeout(resolve, 800));
+      const notes = [
+        `Guests: ${form.guests}`,
+        form.dietaryRequirements.trim() &&
+          `Dietary requirements: ${form.dietaryRequirements.trim()}`,
+        form.accessibilityNeeds.trim() &&
+          `Accessibility needs: ${form.accessibilityNeeds.trim()}`,
+      ].filter(Boolean);
+      const response = await fetch(`/api/events/${event.id}/register`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          fullName: form.fullName,
+          email: form.email.trim(),
+          phone: form.phone,
+          message: notes.join("\n").slice(0, 2000),
+        }),
+      });
+      if (!response.ok) throw new Error("Registration failed");
       setStatus("success");
     } catch {
       setStatus("error");
@@ -71,11 +88,11 @@ export function EventRegistrationForm({
         role="status"
       >
         <p className="font-semibold text-[#782882]">
-          Thank you, we received your message.
+          Thank you, we received your registration.
         </p>
         <p className="mt-2 text-sm text-[#1E1E1E]/70">
-          You&apos;re registered for <strong>{event.title}</strong>. A
-          confirmation email will be sent shortly.
+          You&apos;re registered for <strong>{event.title}</strong>. We will
+          contact you with the details.
         </p>
       </div>
     );

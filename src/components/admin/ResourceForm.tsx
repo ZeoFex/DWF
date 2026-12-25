@@ -11,6 +11,12 @@ import {
   ConfirmButton,
   MediaDropField,
 } from "@/components/admin";
+import {
+  asResourceTopic,
+  asResourceType,
+  resourceTopics,
+  resourceTypes,
+} from "@/lib/content-options";
 import type { Resource } from "@/generated/prisma";
 
 type ResourceFormProps = { resource?: Resource; isNew?: boolean };
@@ -90,11 +96,19 @@ export function ResourceForm({ resource, isNew = !resource }: ResourceFormProps)
             <AdminInput name="category" defaultValue={resource?.category ?? "Guides"} required />
           </AdminField>
           <AdminField label="Format" required>
-            <AdminInput name="format" defaultValue={resource?.format ?? "PDF"} required />
+            <AdminSelect name="format" defaultValue={asResourceType(resource?.format ?? "pdf")}>
+              {resourceTypes.map((option) => (
+                <option key={option.value} value={option.value}>{option.label}</option>
+              ))}
+            </AdminSelect>
           </AdminField>
         </div>
         <AdminField label="Topic">
-          <AdminInput name="topic" defaultValue={resource?.topic ?? ""} />
+          <AdminSelect name="topic" defaultValue={asResourceTopic(resource?.topic)}>
+            {resourceTopics.map((option) => (
+              <option key={option.value} value={option.value}>{option.label}</option>
+            ))}
+          </AdminSelect>
         </AdminField>
         <AdminField label="File URL">
           <AdminInput name="fileUrl" type="url" defaultValue={resource?.fileUrl ?? ""} />

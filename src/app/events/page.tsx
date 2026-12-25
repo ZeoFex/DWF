@@ -2,14 +2,12 @@ import type { Metadata } from "next";
 import { PageHero } from "@/components/ui/PageHero";
 import { EventsPageContent } from "@/components/events/EventsPageContent";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { getUpcomingEvents, getPastEvents } from "@/content";
 import { images } from "@/content/images";
+import { getPublicEvents } from "@/lib/public-content";
 import { getEventSchema } from "@/lib/seo-schemas";
 import { getSiteUrl } from "@/lib/site-url";
 
 const siteUrl = getSiteUrl();
-const upcoming = getUpcomingEvents();
-const past = getPastEvents();
 
 export const metadata: Metadata = {
   title: "Events",
@@ -27,9 +25,10 @@ export const metadata: Metadata = {
   },
 };
 
-export default function EventsPage() {
+export default async function EventsPage() {
+  const { upcoming, past, isSample } = await getPublicEvents();
   const eventSchemas = upcoming.map((event) =>
-    getEventSchema(event, `${siteUrl}/events#${event.slug}`)
+    getEventSchema(event, `${siteUrl}/events#${event.slug}`),
   );
 
   return (
@@ -37,11 +36,11 @@ export default function EventsPage() {
       <JsonLd data={eventSchemas} />
       <PageHero
         title="Events"
-        description="Workshops, fundraisers, volunteer orientations and outreach days. The events listed here are samples until we confirm them."
+        description={`Workshops, fundraisers, volunteer orientations and outreach days.${isSample ? " The events listed here are samples until we confirm them." : ""}`}
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "Events" }]}
         backgroundImage={images.gallery.events}
       />
-      <EventsPageContent upcoming={upcoming} past={past} />
+      <EventsPageContent upcoming={upcoming} past={past} isSample={isSample} />
     </>
   );
 }

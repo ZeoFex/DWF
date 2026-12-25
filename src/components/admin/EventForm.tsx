@@ -12,6 +12,7 @@ import {
   ConfirmButton,
   MediaDropField,
 } from "@/components/admin";
+import { asEventCategory, eventCategories } from "@/lib/content-options";
 import { joinJsonArray, parseJsonArray } from "@/lib/admin-utils";
 import type { Event } from "@/generated/prisma";
 
@@ -96,7 +97,11 @@ export function EventForm({ event }: EventFormProps) {
           <AdminTextarea name="description" defaultValue={event?.description} required rows={5} />
         </AdminField>
         <AdminField label="Category" required>
-          <AdminInput name="category" defaultValue={event?.category ?? "Community"} required />
+          <AdminSelect name="category" defaultValue={asEventCategory(event?.category)}>
+            {eventCategories.map((option) => (
+              <option key={option.value} value={option.value}>{option.label}</option>
+            ))}
+          </AdminSelect>
         </AdminField>
         <div className="grid gap-4 sm:grid-cols-2">
           <AdminField label="Starts at" required>

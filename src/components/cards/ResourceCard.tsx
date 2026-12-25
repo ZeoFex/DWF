@@ -37,7 +37,7 @@ export function ResourceCard({ resource, className }: ResourceCardProps) {
     <article
       className={cn(
         "group flex flex-col overflow-hidden rounded-2xl bg-white shadow-sm transition-shadow hover:shadow-md",
-        className
+        className,
       )}
     >
       {resource.imageUrl ? (
@@ -69,19 +69,21 @@ export function ResourceCard({ resource, className }: ResourceCardProps) {
           {resource.description}
         </p>
 
-        <Link
-          href={resource.href}
-          target={isExternal ? "_blank" : undefined}
-          rel={isExternal ? "noopener noreferrer" : undefined}
-          className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#46A0DC] transition-colors hover:text-[#2E86C1] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#46A0DC] focus-visible:ring-offset-2 rounded"
-        >
-          {resource.type === "pdf" ? "Download" : "View resource"}
-          {isExternal ? (
-            <ExternalLink className="h-4 w-4" aria-hidden="true" />
-          ) : (
-            <ArrowRight className="h-4 w-4" aria-hidden="true" />
-          )}
-        </Link>
+        {resource.href && (
+          <Link
+            href={resource.href}
+            target={isExternal ? "_blank" : undefined}
+            rel={isExternal ? "noopener noreferrer" : undefined}
+            className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#46A0DC] transition-colors hover:text-[#2E86C1] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#46A0DC] focus-visible:ring-offset-2 rounded"
+          >
+            {resource.type === "pdf" ? "Download" : "View resource"}
+            {isExternal ? (
+              <ExternalLink className="h-4 w-4" aria-hidden="true" />
+            ) : (
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            )}
+          </Link>
+        )}
       </div>
     </article>
   );

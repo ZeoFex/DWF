@@ -10,13 +10,12 @@ import {
   Twitter,
   Youtube,
 } from "lucide-react";
-import { navigation, programs, siteConfig } from "@/content";
 import { cn } from "@/lib/utils";
 import { BrandLogo } from "@/components/layout/BrandLogo";
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { NewsletterForm } from "@/components/forms/NewsletterForm";
-import type { SocialPlatform } from "@/types";
+import type { NavItem, SiteConfig, SocialPlatform } from "@/types";
 
 const socialIcons: Record<SocialPlatform, typeof Facebook> = {
   facebook: Facebook,
@@ -55,17 +54,18 @@ function FooterLinkGroup({
   );
 }
 
-export function Footer() {
-  const { contact, social } = siteConfig;
+interface FooterProps {
+  site: SiteConfig;
+  navigation: NavItem[];
+  programLinks: { label: string; href: string }[];
+}
+
+export function Footer({ site, navigation, programLinks }: FooterProps) {
+  const { contact, social } = site;
   const getInvolved = navigation.find((item) => item.label === "Get Involved");
   const quickLinks = navigation.filter(
     (item) => !["Get Involved", "Our Programs"].includes(item.label)
   );
-
-  const programLinks = programs.map((p) => ({
-    label: p.title,
-    href: `/programs/${p.slug}`,
-  }));
 
   const involvedLinks =
     getInvolved?.children?.map((c) => ({ label: c.label, href: c.href })) ?? [
@@ -99,7 +99,7 @@ export function Footer() {
               className="focus-visible:ring-white focus-visible:ring-offset-[#1E1E1E]"
             />
             <p className="mt-4 text-sm leading-relaxed text-white/70">
-              {siteConfig.description}
+              {site.description}
             </p>
             <Button href="/donate" variant="coral" className="mt-6">
               Donate Now
@@ -184,7 +184,7 @@ export function Footer() {
       <div className="border-t border-white/10">
         <Container className="flex flex-col items-center justify-between gap-4 py-6 sm:flex-row">
           <p className="text-sm text-white/60">
-            © {new Date().getFullYear()} {siteConfig.name}. All rights reserved.
+            © {new Date().getFullYear()} {site.name}. All rights reserved.
           </p>
           <div className="flex gap-6 text-sm">
             <Link

@@ -1,20 +1,22 @@
 import { siteConfig } from "@/content";
 import { getSiteUrl } from "@/lib/site-url";
-import type { BlogPost, Event } from "@/types";
+import type { BlogPost, Event, SiteConfig } from "@/types";
 
 const siteUrl = getSiteUrl();
 
 /** Organization / NonProfit schema for site-wide use. */
-export function getOrganizationSchema(): Record<string, unknown> {
-  const { contact, social } = siteConfig;
+export function getOrganizationSchema(
+  site: SiteConfig
+): Record<string, unknown> {
+  const { contact, social } = site;
 
   return {
     "@context": "https://schema.org",
     "@type": "NGO",
-    name: siteConfig.name,
-    alternateName: siteConfig.shortName,
+    name: site.name,
+    alternateName: site.shortName,
     url: siteUrl,
-    description: siteConfig.description,
+    description: site.description,
     address: {
       "@type": "PostalAddress",
       streetAddress: [contact.address.line1, contact.address.line2]

@@ -2,13 +2,14 @@
 
 import { useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
-import { getFeaturedTestimonials } from "@/content";
 import { TestimonialCard } from "@/components/cards/TestimonialCard";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { cn } from "@/lib/utils";
+import type { Testimonial } from "@/types";
 
 interface TestimonialsSectionProps {
+  testimonials: Testimonial[];
   title?: string;
   description?: string;
   className?: string;
@@ -16,12 +17,12 @@ interface TestimonialsSectionProps {
 }
 
 export function TestimonialsSection({
+  testimonials,
   title = "Stories From Our Community",
   description = "Hear from students, educators, volunteers, and partners who are part of our mission.",
   className,
   enableCarousel = false,
 }: TestimonialsSectionProps) {
-  const testimonials = getFeaturedTestimonials(6);
   const [activeIndex, setActiveIndex] = useState(0);
 
   const goPrev = () =>

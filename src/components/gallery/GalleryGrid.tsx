@@ -2,18 +2,18 @@
 
 import { useMemo, useState } from "react";
 import Image from "next/image";
-import { galleryAlbums } from "@/content";
 import { Lightbox } from "@/components/ui/Lightbox";
 import { cn } from "@/lib/utils";
-import type { GalleryImage } from "@/types";
+import type { GalleryAlbum, GalleryImage } from "@/types";
 
 interface GalleryGridProps {
+  albums: GalleryAlbum[];
   className?: string;
 }
 
 type FilterOption = "all" | string;
 
-export function GalleryGrid({ className }: GalleryGridProps) {
+export function GalleryGrid({ albums, className }: GalleryGridProps) {
   const [filter, setFilter] = useState<FilterOption>("all");
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [lightboxIndex, setLightboxIndex] = useState(0);
@@ -21,14 +21,14 @@ export function GalleryGrid({ className }: GalleryGridProps) {
   const allImages: (GalleryImage & { albumSlug: string; albumTitle: string })[] =
     useMemo(
       () =>
-        galleryAlbums.flatMap((album) =>
+        albums.flatMap((album) =>
           album.images.map((img) => ({
             ...img,
             albumSlug: album.slug,
             albumTitle: album.title,
           }))
         ),
-      []
+      [albums]
     );
 
   const filteredImages =
@@ -43,7 +43,7 @@ export function GalleryGrid({ className }: GalleryGridProps) {
 
   const filters: { value: FilterOption; label: string }[] = [
     { value: "all", label: "All" },
-    ...galleryAlbums.map((a) => ({ value: a.slug, label: a.title })),
+    ...albums.map((a) => ({ value: a.slug, label: a.title })),
   ];
 
   return (

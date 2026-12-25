@@ -27,9 +27,14 @@ type FilterOption = "all" | EventCategory;
 interface EventsPageContentProps {
   upcoming: Event[];
   past: Event[];
+  isSample: boolean;
 }
 
-export function EventsPageContent({ upcoming, past }: EventsPageContentProps) {
+export function EventsPageContent({
+  upcoming,
+  past,
+  isSample,
+}: EventsPageContentProps) {
   const [category, setCategory] = useState<FilterOption>("all");
   const nextEvent = upcoming[0] ?? null;
 
@@ -132,13 +137,13 @@ export function EventsPageContent({ upcoming, past }: EventsPageContentProps) {
         </Container>
       </section>
 
-      {registrationEvent && registrationEvent.registrationRequired && (
+      {!isSample && registrationEvent?.registrationRequired && (
         <section className="bg-[#46A0DC]/5 py-12 sm:py-16">
           <Container>
             <div className="grid gap-10 lg:grid-cols-2 lg:items-start">
               <SectionHeading
                 title="Event Registration"
-                description="Reserve your spot for an upcoming event. Confirmation details will be sent by email."
+                description="Reserve your spot for an upcoming event. We will contact you with the details."
               />
               <div className="rounded-2xl bg-white p-6 shadow-sm sm:p-8">
                 <label htmlFor="registration-event" className="sr-only">
@@ -174,7 +179,11 @@ export function EventsPageContent({ upcoming, past }: EventsPageContentProps) {
         <Container>
           <SectionHeading
             title="Past Events"
-            description="Past foundation events. The events shown are samples until we confirm them."
+            description={
+              isSample
+                ? "Past foundation events. The events shown are samples until we confirm them."
+                : "Past foundation events."
+            }
           />
 
           {filteredPast.length === 0 ? (
